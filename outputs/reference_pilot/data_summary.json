@@ -1,0 +1,15 @@
+{
+  "eligible_after_exact_dedup": 15810,
+  "duplicates_removed": 1,
+  "selected": 100,
+  "years": [
+    2010,
+    2012
+  ],
+  "seed": 2026,
+  "excluded_ids": 1500,
+  "raw_words_median": 767.0,
+  "clean_words_median": 754.5,
+  "rules": "raw>=300 alphabetic tokens, clean>=200, >=2 raw speaker labels. Language and completeness need manual audit.",
+  "source": "Kaggle INTERVIEW"
+}

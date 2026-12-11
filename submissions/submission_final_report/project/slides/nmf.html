@@ -1,0 +1,38 @@
+<section id="nmf" style="gap:24px">
+<h2>Method 3 · NMF (K = 12): sharp subjects, three kinds of format</h2>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:640px;gap:14px">
+<img src="/_blob/02a14ccaf3c3bfc200b65cb30aa199ae" alt="Grouped bar chart: share of each program’s training loops in which each of the twelve NMF topics has the largest weight, for Morning Edition, All Things Considered and Talk of the Nation. War and foreign policy and economy are highest in Morning Edition; stories and music are highest in All Things Considered; call-ins and generic talk are highest in Talk of the Nation." style="width:640px;height:446px;object-fit:contain">
+<p class="small">Share of each program’s loops where the topic has the largest weight</p>
+<div class="qa"><p class="q">Why K = 12?</p><p class="a">Highest NPMI (0.260), and it separates three kinds of format text that cleaning v2 must remove. Reconstruction error has no elbow, so it cannot pick K.</p></div>
+</div>
+<div class="col grow" style="gap:14px">
+<table class="tight" style="font-size:24px">
+<tr class="hd blue"><th style="width:40%">Topic (draft reading)</th><th style="width:44%">Top terms</th><th style="width:16%;text-align:right">NPMI</th></tr>
+<tr class="fmt"><td>Political Junkie (format)</td><td>political, junkie, rudin</td><td style="text-align:right">0.38</td></tr>
+<tr><td>Parties and Congress</td><td>party, republican, senate</td><td style="text-align:right">0.36</td></tr>
+<tr><td>Presidential campaign</td><td>romney, obama, gingrich</td><td style="text-align:right">0.35</td></tr>
+<tr class="fmt"><td>Intros and sign-offs (format)</td><td>today, york, website</td><td style="text-align:right">0.33</td></tr>
+<tr><td>Schools</td><td>school, students, teachers</td><td style="text-align:right">0.33</td></tr>
+<tr><td>War and foreign policy</td><td>war, iran, military</td><td style="text-align:right">0.26</td></tr>
+<tr><td>Books</td><td>book, read, story</td><td style="text-align:right">0.22</td></tr>
+<tr><td>Economy</td><td>money, percent, tax</td><td style="text-align:right">0.22</td></tr>
+<tr class="fmt"><td>Call-ins (format)</td><td>hi, line, caller</td><td style="text-align:right">0.19</td></tr>
+<tr><td>Stories, music (mixed)</td><td>said, years, music</td><td style="text-align:right">0.12</td></tr>
+<tr><td>Generic talk</td><td>people, lot, feel</td><td style="text-align:right">0.12</td></tr>
+<tr><td>Generic / science talk</td><td>things, actually, science</td><td style="text-align:right">0.10</td></tr>
+</table>
+</div>
+</div>
+<p class="concl">Conclusion: named entities make the sharpest topics (NPMI ≥ 0.33); format text forms three topics with 17% of loops; generic talk still holds 28%.</p>
+<div class="foot"><p class="src">TF-IDF, Frobenius loss, 5 seeds per K on 12,176 training loops · italic rows are format topics · v1 document-level NMF (K = 8) scored 0.56 micro-F1 on test</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+NMF factorises the TF-IDF matrix into non-negative topic and loading matrices. Coherence was highest at K equals 12, and reconstruction error fell so smoothly that it could not choose K, so I used coherence plus reading. The result is the most readable word-count model. Topics built on names are the sharpest: the Political Junkie segment, party politics and the Romney campaign all score above 0.34. Format text is now explicit: call-ins, guest introductions and sign-offs, and the Political Junkie montage each get their own topic, together 17 percent of loops. Hard news is Morning Edition’s language, stories and music belong to All Things Considered, and generic conversation, still 28 percent of loops, is mostly Talk of the Nation. In the version-one evaluation, document-level NMF at K equals 8 reached 0.56 micro-F1 on the test set, but it had no health, science or environment topic to map.
+
+含义（中文）：
+- NMF 把 TF-IDF 矩阵 X 分解成 W·H（都非负）；H 的每一行是一个 topic 的词权重。
+- 选 K：NPMI K=12 最高 0.260；stability K=10 最高 0.75，K=12 为 0.67；reconstruction error 每步只降 0.16–0.34%，没有 elbow。最后用 coherence + 阅读定 K=12。
+- 三个 format topic：T6 call-in（hi, line, caller）、T11 intro/sign-off、T10 Political Junkie 开场 montage，合计 16.9% 的 loops。这正是 Q1 要分出来的东西，也是 cleaning v2 的目标。
+- 节目差异：T0 war 和 T4 economy 在 ME 分别 22.5%、21.0%，TOTN 只有 9.1%、6.7%；T7 stories/music 在 ATC 20.6%。
+- 页脚的 0.56 是 v1 文档级 K=8 模型在 50 篇 test 上的 micro-F1；loop 级 K=12 模型没有做 held-out 测试。</aside>
+</section>

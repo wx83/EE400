@@ -1,0 +1,11 @@
+{
+  "POLITICS": "Elections, government, public policy and legal institutions. A passing politician name is insufficient.",
+  "WORLD": "International affairs, conflict and diplomacy. Foreign geography alone is insufficient.",
+  "BUSINESS": "Markets, employment, companies and economic policy.",
+  "HEALTH": "Medicine, public health, health care and patient experience.",
+  "SCI_TECH": "Scientific research, engineering and technology beyond a passing mention.",
+  "CULTURE": "Arts, books, music, film, sport and cultural criticism.",
+  "SOCIETY": "Education, social issues, community and substantive personal experiences.",
+  "ENVIRONMENT": "Climate, ecology, conservation, natural hazards and environmental policy.",
+  "OTHER": "Substantive subject outside the current codebook; explain why in notes."
+}

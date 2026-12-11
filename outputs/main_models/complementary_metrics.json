@@ -1,0 +1,8 @@
+{
+  "lsa_dimensions": 50,
+  "lsa_relative_reconstruction_error": 0.8888713764818802,
+  "lsa_explained_variance_ratio_sum": 0.1760293192566545,
+  "kmeans_k": 8,
+  "kmeans_cosine_silhouette": 0.08149842440458206,
+  "note": "Silhouette uses LSA representation; LDA perplexity and NMF/SVD errors are different objectives."
+}

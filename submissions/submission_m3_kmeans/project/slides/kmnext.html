@@ -1,0 +1,31 @@
+<section id="kmnext" style="gap:32px">
+<h2>What K-means changes in the next phase</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<div class="col" style="width:540px;gap:6px;align-items:center">
+<img src="/_blob/b8f1ab98ebfe6ecb185ce76601a10d4e" alt="t-SNE map of 4,000 sampled training loops. The three best clusters, Iran nuclear, Science Friday and Romney campaign, form tight separate islands; the three worst clusters, Thanks Neal, Life stories and actually, are scattered across the middle of the map among other loops." style="width:540px;height:464px;object-fit:contain">
+<p class="small">t-SNE of 4,000 loops: best 3 form islands, worst 3 scatter</p>
+</div>
+<div class="col grow" style="gap:14px">
+<div class="qx"><p class="q">Q5 · How did k-means guide the next phase of language modelling? What will we change?</p></div>
+<table class="tight">
+<tr class="hd blue"><th style="width:46%">K-means showed</th><th style="width:54%">So next we will</th></tr>
+<tr><td>13% of loops are format: call-ins, sign-offs, named segments</td><td>Clean v2: strip call-in and sign-off lines, host names and segment names</td></tr>
+<tr><td>23% are generic talk (mean silhouette 0.11)</td><td>Add filler words (actually, lot, things, little bit) to the stop list</td></tr>
+<tr><td>k = 50 splits politics into 5 and the Middle East into 6</td><td>Fit LDA and NMF with K ≈ 8, near the 8 codebook categories; pick K by coherence, stability and reading</td></tr>
+<tr><td>Silhouette rewards unique words, not meaning (Science Friday 0.39)</td><td>Judge topics by coherence and reading, then try sentence embeddings (BERTopic)</td></tr>
+</table>
+</div>
+</div>
+<p class="concl">Answer: clean out format and filler first, then fit LDA and NMF with K ≈ 8 and judge topics by coherence and reading.</p>
+<div class="foot"><p class="src">Talk of the Nation supplies 77% of training loops, so per-program shares are reported alongside the topics</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+K-means gave me a map of the data before the real topic modelling, and it changed four things. First, 13% of loops are show format: call-in greetings, sign-offs and named segments. In the next cleaning pass I strip those lines, the host names and the segment names. Second, almost a quarter of loops are generic conversation with very low silhouette, so I add filler words like “actually”, “lot” and “little bit” to the stop list. Third, k = 50 cut big subjects into pieces, politics into five clusters and the Middle East into six. So the next models are LDA and NMF with about eight topics, close to the eight news categories in my codebook, and I choose K with coherence, stability and by reading the topics. Fourth, silhouette rewards unique words, not meaning: a radio segment scored as high as Iran. So I will judge topics by coherence and by reading them, and then try sentence embeddings with BERTopic, which group loops by meaning rather than word counts. The map on the left shows the problem: the best clusters are islands, the worst are spread across everything.
+
+含义（中文）：
+- 左图 t-SNE：把 4,000 个随机抽样 loop 的 LSA 向量投到 2 维（cosine 距离）。只给 silhouette 最好 3 个和最差 3 个 cluster 上色，其他灰色。最好的（Iran、Science Friday、Romney）是紧凑的“小岛”；最差的（Thanks Neal、Life stories、actually）散在地图中间，和其他 loops 混在一起，这就是 silhouette 低的原因。t-SNE 只用于可视化，距离和位置不能精确解读。
+- Q5 的回答分四条。调整 1（cleaning）：format clusters 共 1,589 个 loops（13%），几乎全来自 TOTN（82–99%）。v2 清洗去掉 call-in 寒暄、结束语、主持人名字（Neal Conan、Ken Rudin、Ira Flatow）和栏目名。
+- 调整 2（stopwords）：generic clusters 共 2,769 个 loops（23%），平均 silhouette 0.11，是四类里最低的。把口语填充词加入 stop list。
+- 调整 3（模型和 K）：k-means 是硬聚类，一个 loop 只能属于一个 cluster；LDA/NMF 允许一个 loop 混合多个 topic，更适合对话。K 取 8 左右，和 codebook 的 8 个实质类别对应，用 NPMI coherence、seed stability 和人工阅读来选。
+- 调整 4（评价方式和表示）：silhouette 只看词汇是否独特，所以 format 栏目也能得高分。以后用 coherence + 阅读来评价，并试 BERTopic（SBERT embeddings），按语义而不是词频分组。
+- 页脚：TOTN 占训练 loops 的 77%，很多 cluster 里 TOTN 占 66–99%，所以比较节目时要报告每个节目内部的比例，而不是原始计数。</aside>
+</section>

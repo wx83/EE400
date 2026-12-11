@@ -1,0 +1,4 @@
+id_a,split_a,id_b,split_b,containment
+6580,train,8233,train,0.99
+104376,train,104377,train,0.97
+32384,train,34852,train,0.75

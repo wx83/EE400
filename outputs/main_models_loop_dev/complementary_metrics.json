@@ -1,0 +1,31 @@
+{
+  "unit": "loop",
+  "lsa_dimensions": 50,
+  "lsa_relative_reconstruction_error": 0.9545653947087123,
+  "lsa_explained_variance_ratio_sum": 0.07509440965477654,
+  "kmeans_k_candidates": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    20,
+    25,
+    30,
+    40,
+    50,
+    60,
+    80,
+    100,
+    150
+  ],
+  "kmeans_k": 50,
+  "kmeans_k_at_search_boundary": false,
+  "kmeans_selection_rule": "max mean cosine silhouette over seeds on L2-normalised training LSA; ties -> smaller k",
+  "kmeans_cosine_silhouette": 0.1949173468225283,
+  "note": "Silhouette uses LSA representation; LDA perplexity and NMF/SVD errors are different objectives. High-dimensional text silhouettes are low and often favour small k: read kmeans_selection.csv/png and kmeans_clusters.csv before relying on the chosen k."
+}

@@ -1,0 +1,200 @@
+{
+ "validation": {
+  "macro_f1_supported_union": 0.5938792883215425,
+  "macro_f1_fixed_codebook": 0.52789270073026,
+  "micro_f1": 0.5934065934065934,
+  "micro_precision": 0.81,
+  "micro_recall": 0.4682080924855491,
+  "per_category": [
+   {
+    "category": "POLITICS",
+    "precision": 0.7142857142857143,
+    "recall": 0.39473684210526316,
+    "f1": 0.5084745762711864,
+    "support": 38,
+    "predicted_positive": 21,
+    "false_positive": 6,
+    "false_negative": 23
+   },
+   {
+    "category": "WORLD",
+    "precision": 0.85,
+    "recall": 0.6538461538461539,
+    "f1": 0.7391304347826086,
+    "support": 26,
+    "predicted_positive": 20,
+    "false_positive": 3,
+    "false_negative": 9
+   },
+   {
+    "category": "BUSINESS",
+    "precision": 0.9090909090909091,
+    "recall": 0.35714285714285715,
+    "f1": 0.5128205128205128,
+    "support": 28,
+    "predicted_positive": 11,
+    "false_positive": 1,
+    "false_negative": 18
+   },
+   {
+    "category": "HEALTH",
+    "precision": 0.6,
+    "recall": 0.5,
+    "f1": 0.5454545454545454,
+    "support": 6,
+    "predicted_positive": 5,
+    "false_positive": 2,
+    "false_negative": 3
+   },
+   {
+    "category": "SCI_TECH",
+    "precision": 1.0,
+    "recall": 0.38095238095238093,
+    "f1": 0.5517241379310345,
+    "support": 21,
+    "predicted_positive": 8,
+    "false_positive": 0,
+    "false_negative": 13
+   },
+   {
+    "category": "CULTURE",
+    "precision": 1.0,
+    "recall": 0.5555555555555556,
+    "f1": 0.7142857142857143,
+    "support": 18,
+    "predicted_positive": 10,
+    "false_positive": 0,
+    "false_negative": 8
+   },
+   {
+    "category": "SOCIETY",
+    "precision": 0.8125,
+    "recall": 0.4642857142857143,
+    "f1": 0.5909090909090909,
+    "support": 28,
+    "predicted_positive": 16,
+    "false_positive": 3,
+    "false_negative": 15
+   },
+   {
+    "category": "ENVIRONMENT",
+    "precision": 0.5555555555555556,
+    "recall": 0.625,
+    "f1": 0.5882352941176471,
+    "support": 8,
+    "predicted_positive": 9,
+    "false_positive": 4,
+    "false_negative": 3
+   },
+   {
+    "category": "OTHER",
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0,
+    "predicted_positive": 0,
+    "false_positive": 0,
+    "false_negative": 0
+   }
+  ]
+ },
+ "test": {
+  "macro_f1_supported_union": 0.6788359788359789,
+  "macro_f1_fixed_codebook": 0.6034097589653146,
+  "micro_f1": 0.6515151515151515,
+  "micro_precision": 0.86,
+  "micro_recall": 0.524390243902439,
+  "per_category": [
+   {
+    "category": "POLITICS",
+    "precision": 0.8,
+    "recall": 0.47058823529411764,
+    "f1": 0.5925925925925926,
+    "support": 17,
+    "predicted_positive": 10,
+    "false_positive": 2,
+    "false_negative": 9
+   },
+   {
+    "category": "WORLD",
+    "precision": 0.7142857142857143,
+    "recall": 0.45454545454545453,
+    "f1": 0.5555555555555556,
+    "support": 11,
+    "predicted_positive": 7,
+    "false_positive": 2,
+    "false_negative": 6
+   },
+   {
+    "category": "BUSINESS",
+    "precision": 0.8333333333333334,
+    "recall": 0.5555555555555556,
+    "f1": 0.6666666666666666,
+    "support": 9,
+    "predicted_positive": 6,
+    "false_positive": 1,
+    "false_negative": 4
+   },
+   {
+    "category": "HEALTH",
+    "precision": 1.0,
+    "recall": 0.2857142857142857,
+    "f1": 0.4444444444444444,
+    "support": 7,
+    "predicted_positive": 2,
+    "false_positive": 0,
+    "false_negative": 5
+   },
+   {
+    "category": "SCI_TECH",
+    "precision": 1.0,
+    "recall": 0.875,
+    "f1": 0.9333333333333333,
+    "support": 8,
+    "predicted_positive": 7,
+    "false_positive": 0,
+    "false_negative": 1
+   },
+   {
+    "category": "CULTURE",
+    "precision": 1.0,
+    "recall": 0.6153846153846154,
+    "f1": 0.7619047619047619,
+    "support": 13,
+    "predicted_positive": 8,
+    "false_positive": 0,
+    "false_negative": 5
+   },
+   {
+    "category": "SOCIETY",
+    "precision": 0.7142857142857143,
+    "recall": 0.35714285714285715,
+    "f1": 0.47619047619047616,
+    "support": 14,
+    "predicted_positive": 7,
+    "false_positive": 2,
+    "false_negative": 9
+   },
+   {
+    "category": "ENVIRONMENT",
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 3,
+    "predicted_positive": 3,
+    "false_positive": 0,
+    "false_negative": 0
+   },
+   {
+    "category": "OTHER",
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "support": 0,
+    "predicted_positive": 0,
+    "false_positive": 0,
+    "false_negative": 0
+   }
+  ]
+ }
+}

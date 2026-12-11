@@ -1,0 +1,22 @@
+<section id="limits" style="gap:28px">
+<h2>Limitations and what comes next</h2>
+<p class="road">PREPARE → EXPLORE → CLASSIFY → <b>SYNTHESIZE</b></p>
+<table class="tight">
+<tr class="hd orange"><th style="width:48%">What the results exposed</th><th style="width:52%">Next step</th></tr>
+<tr><td>Cleaning v1 left call-in boilerplate in 14 of 30 audited records</td><td><span class="hl">Cleaning v2 at sentence level</span></td></tr>
+<tr><td>Talk of the Nation is 77% of training loops</td><td><span class="hl">Cap loops per transcript</span> or weight programs</td></tr>
+<tr><td>Test n = 50, used once; reference labels and topic readings are LLM-drafted</td><td><span class="hl">New test set</span>; human-labelled subset; human topic rating</td></tr>
+<tr><td>BERTopic leaves 38% outliers; loop-level models never tested held-out</td><td>Reassign outliers; <span class="hl">map, test once</span>; combine NLI + embedding</td></tr>
+</table>
+<ul class="take"><li>The biggest gaps are <span class="hl">incomplete cleaning, one dominant program, and a small LLM-labelled test set</span>.</li><li>With more time the whole pipeline would run once more: clean v2, rebalance, choose K again, one held-out test.</li></ul>
+<div class="foot"><p class="src">Open decisions are recorded in outputs/decision_log.md (D6, D7) and the Milestone 4 limitations</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Four things limit these results, and each points to a next step. The first cleaning pass left call-in boilerplate in nearly half the audited records and deleted some real content; version two should cut at sentence level. Talk of the Nation supplies 77 percent of the loops, so every model is shaped by one program; a cap per transcript or program weights would fix that. The test set is small and has been used once, its reference labels were written by a language model rather than people, and the topic readings were drafted by an AI assistant and confirmed by me; a new test set, a human-labelled subset and a completed human rating sheet would tell us how much to trust those numbers. And BERTopic leaves 38 percent of loops unassigned while the loop-level models were never tested on held-out data; reassigning outliers, testing once, and combining the two zero-shot methods are the obvious moves. With more time I would run the whole pipeline once more, end to end.
+
+含义（中文）：
+- 这页回答 guideline 里的常见提问 "What would you do with more time?"，并且按 tips 要求 "admit the messy parts"。
+- 四条都是有记录的问题：decision_log D6（audit 14/30、3/30）、D7（v2 推迟）、M4 limitations（TOTN 77%、未测试的 loop 级模型）、BERTopic 38% outliers。
+- Cleaning v2 必须配全新的 test set（locked_v2），因为 v1 的 50 篇已经被看过。
+- 人工标注一个子集后可以算 kappa，验证 LLM reference labels 可信到什么程度；human rating sheet（outputs/human_rating/rating_sheet.csv）还没填。
+- 组合 zero-shot：embedding precision 0.86 但只给一个标签，NLI recall 0.70 但过度预测。</aside>
+</section>

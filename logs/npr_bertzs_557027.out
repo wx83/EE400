@@ -1,0 +1,31 @@
+name, memory.total [MiB]
+NVIDIA H200, 143771 MiB
+train loops 12176
+embedded (12176, 384) 25s
+umap done 73s
+{'min_cluster_size': 25, 'n_topics': 116, 'outlier_share': 0.32637976346911957, 'npmi_mean': 0.28390539922095703, 'diversity': 0.9594827586206897}
+{'min_cluster_size': 50, 'n_topics': 44, 'outlier_share': 0.37894218134034163, 'npmi_mean': 0.3138508088575322, 'diversity': 0.9681818181818181}
+{'min_cluster_size': 100, 'n_topics': 22, 'outlier_share': 0.4333935611038108, 'npmi_mean': 0.26135838685947727, 'diversity': 1.0}
+{'min_cluster_size': 200, 'n_topics': 3, 'outlier_share': 0.14167214191852825, 'npmi_mean': 0.26588948315125244, 'diversity': 1.0}
+ min_cluster_size  n_topics  outlier_share  npmi_mean  diversity
+               25       116          0.326      0.284      0.959
+               50        44          0.379      0.314      0.968
+              100        22          0.433      0.261      1.000
+              200         3          0.142      0.266      1.000
+== done Wed Dec  2 15:32:44 2026
+selected on validation: max 0.8
+{'macro_f1_supported_union': 0.5240150642093633, 'macro_f1_fixed_codebook': 0.5240150642093633, 'micro_f1': 0.5786802030456852, 'micro_precision': 0.4956521739130435, 'micro_recall': 0.6951219512195121}
+   category  precision  recall    f1  support  predicted_positive  false_positive  false_negative
+   POLITICS      0.765   0.765 0.765       17                  17               4               4
+      WORLD      0.857   0.545 0.667       11                   7               1               5
+   BUSINESS      0.462   0.667 0.545        9                  13               7               3
+     HEALTH      0.368   1.000 0.538        7                  19              12               0
+   SCI_TECH      0.615   1.000 0.762        8                  13               5               0
+    CULTURE      0.750   0.462 0.571       13                   8               2               7
+    SOCIETY      0.533   0.571 0.552       14                  15               7               6
+ENVIRONMENT      0.188   1.000 0.316        3                  16              13               0
+      OTHER      0.000   0.000 0.000        0                   7               7               0
+embedding ZSC validation {'macro_f1_supported_union': 0.5938792883215425, 'macro_f1_fixed_codebook': 0.52789270073026, 'micro_f1': 0.5934065934065934, 'micro_precision': 0.81, 'micro_recall': 0.4682080924855491}
+embedding ZSC test {'macro_f1_supported_union': 0.6788359788359789, 'macro_f1_fixed_codebook': 0.6034097589653146, 'micro_f1': 0.6515151515151515, 'micro_precision': 0.86, 'micro_recall': 0.524390243902439}
+== done
+== all done Wed Dec  2 15:34:21 PST 2026

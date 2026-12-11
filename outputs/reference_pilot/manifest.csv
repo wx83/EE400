@@ -1,0 +1,105 @@
+id,program,title,episode_date,year,raw_words,clean_words,turns,speaker_labels,hash,dropped_turns,split
+117762,All Things Considered,The Ivory Coast's Presidential Problem,2010-12-05,2010,553,545,22,2,aa8217cffa2428cb4ce2fe3756c6feec1d882bfc2c74bfbaa89200b8673d8285,0,pilot
+117905,All Things Considered,NFL Rebroadcast Lets The Players Do The Talking,2010-11-27,2010,578,566,24,4,ad0c7f29f92bcb13665e72f8fced1e70321f39f881dc2ca0bf434bc836409d33,0,pilot
+118097,All Things Considered,"Kidnapping, Reprisal Upend Iraqi Woman's Life",2010-11-12,2010,1190,1168,46,6,3262e09cd22f7aeea348edf6132913702b5dac7c664076f80253ab31aefa16e6,0,pilot
+118399,All Things Considered,'The Forgotten Hero' Of The Civil Rights Movement,2010-10-24,2010,813,813,34,2,a3dc2d832e7edf43515066139e2a8b732bab7fa12c952b9fdc19e6b373e25a0e,0,pilot
+118801,All Things Considered,"Public Health Minister: Providing Care In Afghanistan Is Challenging, But Essential",2010-09-27,2010,746,746,25,2,6b49c3b2015ac6b9afbc8340e609f7e31798dabc647c306541fa1361931e80ff,0,pilot
+119266,All Things Considered,Study: Circumcision Rates Falling Fast In U.S.,2010-08-22,2010,562,559,22,3,e28240893e547b765b6ea3ce8719045e4c0a6a3343ad7706d8db3059f879798e,0,pilot
+119433,All Things Considered,'Superclogger': Free Theater On L.A.'s Freeways,2010-08-11,2010,693,671,36,5,8d5c02429a3956b735177b8aa5bdf1565f5459b29220df5ccacb0eea5a64bc60,0,pilot
+120998,All Things Considered,Lawmakers Gird For Fight On Financial Overhaul Bill,2010-04-13,2010,485,469,19,9,a1e44dd85e20c23b882b562eb651e4a8b030c91b40e4266a6f545497daf770b4,0,pilot
+121517,All Things Considered,Sen. Alexander Blasts Obama Health Proposal,2010-03-03,2010,853,853,17,2,b9adeb68b7ff8107b1b97bfdfeca6880f1aabe823d64309dd3e072cd782815c2,0,pilot
+121522,All Things Considered,Idea Of Nullification Gains Steam In Texas,2010-03-03,2010,624,609,25,9,f59abfae776db15bf8ca62311da7b06001dcaa827b7cc4fa229945ad09178df2,0,pilot
+121841,All Things Considered,The Economics Of Snowstorms,2010-02-05,2010,807,798,28,4,6d6dad660fdfcfdd00bd6550304f873ba6cc6ef8524200567ea811ed6f071ab3,0,pilot
+112484,All Things Considered,"In Cairo, Women Protest Recent Crackdowns",2011-12-20,2011,425,419,13,3,05d3d28d3cffbc2274065c473c76828d25ff0af65c2916bc743bb4517980f011,0,pilot
+112624,All Things Considered,WSJ's Ante Discusses 'Flash Sale' Sites,2011-12-12,2011,706,700,21,2,15047dfa0c7a3cb77c5f52003e3576dd24d47501315a56c74ad6e475e72dc948,0,pilot
+112639,All Things Considered,GOP Hopefuls Ready For Debate In Iowa,2011-12-10,2011,753,747,13,2,32e5dcc07a959429d644dc2687e83c1ae4d899c888195bb914f70e03ee7b6865,0,pilot
+113008,All Things Considered,Three-Minute Fiction: The Round 7 Winner Is ...,2011-11-12,2011,1578,1544,41,6,741cb2b9909d6e06c1535944bebb21efd881cb11b10b47af0b6c1f40399d858e,0,pilot
+113508,All Things Considered,Week In News: Visionary Steve Jobs Dies,2011-10-08,2011,808,791,18,3,164e1eea31778073fe4deea00462f551f203458d06739f5174f303e76864c706,0,pilot
+114039,All Things Considered,Robot-To-Robot Chat Yields Curious Conversation,2011-09-01,2011,696,691,67,5,f60fecdbca770c24dea4924316237bb22074ee1cfd56635cd66498f8aea2187a,0,pilot
+115160,All Things Considered,NATO Says Strike May Have Killed Libyan Civilians,2011-06-19,2011,478,459,14,4,4725bb82ad5a119004e0d071ac2d20f4a56d56f83f2cfe06bf01fa34d644a3f3,0,pilot
+115272,All Things Considered,Channel 101 Contest Eases Amateurs Into Hollywood,2011-06-15,2011,737,711,40,8,74a3798b331882a730b88515b4e338cde7b262b18ffbe96b8631cd5c861ad867,0,pilot
+115622,All Things Considered,Cycle Of Protest And Crackdown Continues In Syria,2011-05-16,2011,401,397,11,3,4d03ded8d0f63903fdf7238d6a2ef2141c8a3381f6134113285050e0830922c2,0,pilot
+115785,All Things Considered,Palestinian Factions Sign Agreement,2011-05-04,2011,471,457,16,3,d91d4a8b611b718bd24ac4cc1e27936cad14de02c6b1e7627ec7018968f249d0,0,pilot
+116577,All Things Considered,Imam Rauf Speaks About Muslim Radicals Hearings,2011-03-09,2011,1003,1003,27,2,ed334d2f7a7e12eebcc2208f17d8e849bc4748c59b8630f4d17209b0459264da,0,pilot
+107859,All Things Considered,Lance Armstrong And The Business Of Doping,2012-11-21,2012,1107,1085,39,8,c872f81cce1f088c4997142450451190a3736ad2b78eff2ecaa4f48231cf9cca,0,pilot
+108528,All Things Considered,Change In Power Signals New Direction In Republic of Georgia,2012-10-02,2012,444,442,16,4,5f1c7890404ec7ca187160dc65acc21d21816d17a3860acb9effb00c5fdca6cd,0,pilot
+108631,All Things Considered,Controversial 'Anti-Jihad' Ads Posted In New York City,2012-09-24,2012,568,554,22,8,185b1b3e01898a41107093baa2a904274e1faadf52c98c2d0cf2a365bffa3fcb,0,pilot
+108809,All Things Considered,"New Politics Emerge In Aurora, Colo., After Shooting
+                                    <b class=""program-segment__organization"">KUNC</b>",2012-09-12,2012,664,648,23,9,306414fd9b0ffc3288ebbfe180412c74161658363d01d9161a2feb865e843f4c,0,pilot
+108845,All Things Considered,U.S. Adds Haqqani Network To Terrorism Blacklist,2012-09-07,2012,621,607,18,6,00ee7178bdcf4f7eb2561a50182c848a27fa9daeb8093452218f213d1d1839c9,0,pilot
+108997,All Things Considered,"Parks Vie For Space In Miami's Forest Of Condos
+                                    <b class=""program-segment__organization"">WLRN 91.3 FM</b>",2012-08-28,2012,1496,1470,66,11,b4ea326903d33be971796da4f88f59dc4db8b3d1532ade19ae81cf17bc201399,0,pilot
+109317,All Things Considered,Targeted Sikhs Wary Of Saying 'We Are Not Muslims',2012-08-07,2012,741,741,14,3,56eecafc4b77d162c8406ee17068222b30753d2e8170d3729df17db6e9b77136,0,pilot
+109495,All Things Considered,Pa. Town Chases New Energy Dream After Oil Bails,2012-07-26,2012,658,655,17,6,f5a6694f6a300c4c840f4fbf4f8a2877fb35ebd1512ef73fadf25831723eb714,0,pilot
+110554,All Things Considered,Egyptian Families Finding New Interest In Politics,2012-05-11,2012,665,660,27,8,e0cb5131a04686771d4c11566aa29032d73e781856106d173f3b77746469652b,0,pilot
+110662,All Things Considered,Cuba's New Mantra: Viva Private Business,2012-05-02,2012,669,651,22,7,b2013a2475767015b6fa339032e214f674e1005c088de47f48592dc2d7cea46d,0,pilot
+111093,All Things Considered,Syrian Exiles Seek To Spread Word On Internet Radio,2012-04-02,2012,764,755,20,6,086b658082a1524c00c77e44db6b209196b7a5228d15044756418b04bb3e7757,0,pilot
+107673,Morning Edition,Fresh Snow Contributes To European Travel Delays,2010-12-21,2010,713,704,21,3,2862f5b465fa1ecdc3eddc537481b6727186a96f423f49671f7e4a33f08472e1,0,pilot
+107677,Morning Edition,"Obama To Sign Repeal Of 'Don't Ask, Don't Tell'",2010-12-20,2010,814,801,26,5,f413dc25c0ccc6e55a10d8a00a0cf8f1bd09ec1605853e4bd7cf259aab1122a8,0,pilot
+108348,Morning Edition,Rep. Boehner Cast As 'Man Who Would Be Speaker',2010-11-01,2010,549,517,26,7,a7ae00a98323eb58a9c0d33b6611213e70fd1599c3ab9f0c4fd53a3d955e70f6,1,pilot
+108777,Morning Edition,Russia's President Fires Iconic Moscow Mayor,2010-09-28,2010,430,424,15,3,1ecaf558e154e367ecd282d3d3cb1e2acb3042cf5335f1839b33f4ae1873e950,0,pilot
+109199,Morning Edition,Residents Of Pakistani Town Battle Indus River,2010-08-24,2010,715,713,17,2,d5373d87947ac6c1fd7c69b63623ec4639b09760914b5a91a8d444e79ec4a833,0,pilot
+109258,Morning Edition,"'Film Unfinished' Reveals Nazi Horrors, Manipulation",2010-08-20,2010,373,362,17,4,f3cecc09ae70faea5e31b7e5de2d4ac137ee4278a504196f8e80379bbbe5bbb4,0,pilot
+109473,Morning Edition,Contractors Will Take The Place Of Troops In Iraq,2010-08-03,2010,549,549,29,3,3b3a082b4f1af5b26469be1c84aad10a5df357f706d61b28937c34e6183fa53f,0,pilot
+109905,Morning Edition,Oil Spill Crisis Puts Jindal Back On Center Stage,2010-06-30,2010,997,973,38,9,4b0128933a73b7f5f5558b0a3cb591648afaee6f3c49047421f1e49e5b8b5e9c,0,pilot
+109985,Morning Edition,"Tom Cruise, Firmly In Control In 'Knight And Day'",2010-06-23,2010,359,333,22,5,0b9ff56307a880922ab3e744bdd07034c3390f263b056ca073a5e718cae042fe,0,pilot
+110761,Morning Edition,"In 1898, Satisfying A National Appetite For War",2010-04-27,2010,1503,1497,46,3,4362d6a413c1a7bee1c3bbb25b3478d38a9be7fffb9ae92687530b96e365e6b1,0,pilot
+112070,Morning Edition,Haiti's Capital Shattered By Powerful Earthquake,2010-01-13,2010,508,499,19,5,477eb90b687c32cf8fc192f08d26cc09b4116da7104208264359c973e3d4ab44,0,pilot
+112256,Morning Edition,Authors Find Fertile Mix Of Science And Religion,2010-01-01,2010,632,620,19,5,fb45f2f52c80c0797253d860d45086dabfe62fd98aeee3c5323eac85508a73e5,0,pilot
+103494,Morning Edition,Contested Congo Election Fuels Fears Of Violence,2011-12-13,2011,528,523,17,7,4658431526f4a06b7a91ac5c7ddaa20f9d4780a78e66eaf71df8fc3a7f45eaf2,0,pilot
+104292,Morning Edition,Obama Pushes His Financial Plan As Bank Protests Spread,2011-10-07,2011,688,672,23,11,d0175368faaf641746f1755392d2b24d07bb2a8d0b5494a2af01f7708ca438a9,0,pilot
+104323,Morning Edition,China's Growth Gives Policymakers Pause,2011-10-03,2011,746,722,24,8,22f91b69e91235b56f629aaf05280344b27cce3dcf53b41a90d70604ca57caf2,0,pilot
+104679,Morning Edition,Songs Of The Summer: How To Win The Season,2011-08-30,2011,672,637,32,6,9f6850e961784b469eb93eba7b2a33d2fea41aa46a91de0d81925eacde453f21,0,pilot
+104741,Morning Edition,Military Branches Try To Deflect Budget Cuts,2011-08-25,2011,775,754,35,9,9feb28ec23e7d031cf77fa0b43d61e8ad61358a8e7fd33e90e8c7672eeb6876f,0,pilot
+104760,Morning Edition,Mayor Emanuel's First 100 Days: 'I Love This',2011-08-23,2011,605,581,27,7,80d1a1775bb1169e6763b1948b348feafe7b4057e5a66a88595743194a07e5cf,1,pilot
+104818,Morning Edition,Mineral Companies Eye Greenland's Untapped Wealth,2011-08-18,2011,696,684,31,5,a7642507f816d292038c40f669d007d4e01e80fb118d1e6002b7b50a187e6bb6,0,pilot
+104986,Morning Edition,Ailing Mubarak Wheeled Into Cairo Corruption Trial,2011-08-03,2011,669,661,18,3,718feac9fa6673a2065a7eef26fd32cb4d315366dc1cb4aa095402fd185d2831,0,pilot
+105979,Morning Edition,Rolling Fork Ready To Confront Ol' Man River,2011-05-13,2011,767,737,34,9,268cab09818105ead736aa3baeaad6cc6b1beb2491fc856ed04c96cae11b6990,0,pilot
+106396,Morning Edition,Professors Face Scrutiny Over Labor Standoff,2011-04-04,2011,650,648,22,6,675ccabe5cd9fc83821deb4e2754d6a0fcee7226043623a29e8d6616b47c932d,0,pilot
+106629,Morning Edition,Japan's Central Bank Injects Record Cash Infusion,2011-03-14,2011,767,767,22,4,984672468ef60872ae4d016c26986ed3f611589e8b3618f887a9c16ddf8a00f9,0,pilot
+100646,Morning Edition,How To Manipulate People Into Saying 'Yes',2012-07-24,2012,1096,1085,41,5,83a9f17c532c9f755a53a478e37c70b8051df7bbf925a658822f4bb2e39d24b2,0,pilot
+100754,Morning Edition,"For Pirates, U.S. Courts Offer No Safe Harbor",2012-07-18,2012,776,763,32,10,49e32be800d9c3dc477ebc1a6f9ea662b94d65e5b2f5854d2f44d40fc9e59990,0,pilot
+101466,Morning Edition,Obama Seeks To Gain Support Among Military Voters,2012-05-24,2012,788,764,22,9,8c25c8ea23897e72a5742882c052e29c4da01d3e47ec3e198a525c04b645014d,0,pilot
+101472,Morning Edition,"VA Training Helps Clergy Minister To Vets
+                                    <b class=""program-segment__organization"">WUKY</b>",2012-05-23,2012,600,599,18,6,16f1ea41132b611679a387fd4e6d8daa4756af691a3541e6b66dbcc98f21957d,0,pilot
+101548,Morning Edition,Debt Ceiling Debate Is Revived In Washington,2012-05-16,2012,556,547,23,9,638e9fab2d7b4417ea6472ce7ef7d764ad0dd5c5230bda947427deefb92f8760,0,pilot
+102350,Morning Edition,"Tornado Destroys Only School In Henryville, Ind.
+                                    <b class=""program-segment__organization"">Louisville Public Media</b>",2012-03-05,2012,681,676,23,9,6cc3e1862126b63cb3682b42a9ee17261e77285fe97d31b0f23d1de6fba06b90,0,pilot
+102419,Morning Edition,Shareholders Want Political Spending Transparency,2012-02-28,2012,589,580,23,8,ca48596a99d354c8fa6c21bf9c92acee0b0a9200c8c9464501d242f5579423f0,0,pilot
+103105,Morning Edition,Is The Arab Spring Good Or Bad For The U.S.?,2012-01-09,2012,1176,1156,32,8,719b3ee32ea2240e6939c76fc1429becc3857a5642debb40764b78863b647b09,0,pilot
+99265,Morning Edition,Renowned Pakistani Columnist Cowasjee Dies At 86,2012-11-26,2012,380,379,9,2,75989e3b0b8a83cf7715f3eeb9c7b0fa7b32beea5159d46243506a8cc8a5fcd0,0,pilot
+99437,Morning Edition,Opening Lines Set For A Deal To Avoid Fiscal Cliff,2012-11-08,2012,658,643,24,7,febbe8b0ff7cee2962947f13697af8406f4f5bba4655c444d7aa00eb31d9f304,0,pilot
+99829,Morning Edition,Romney Campaigns In Virginia On Debate Momentum,2012-10-05,2012,612,574,37,8,89aed041a8668e279fcad31e75d3548c01d1c259714a6aad56914bdb5192b3bb,0,pilot
+53833,Talk of the Nation,Letters: Phrases From The Bible And The SPLC,2010-12-28,2010,463,460,7,2,f43aaa5836f6c3aa8f27856f257dc9ad0df02ab513bc1ea8a8f3b524a9ac108e,0,pilot
+54208,Talk of the Nation,Searching For Science In A Glass of Beer,2010-12-03,2010,2361,2286,77,6,fb602218a9beb491803d182e3622a0f1db6771a92a3a0340a591f6199bdcc887,1,pilot
+54962,Talk of the Nation,Slip Into The Secret Life of Eels,2010-10-29,2010,4371,4298,147,8,f3d6638bfc370b354057e6d27a23d0ef882fd7276afa3c3b4210cc6894a5c4ed,0,pilot
+55757,Talk of the Nation,More Americans Giving Up On The American Dream,2010-09-27,2010,3026,2949,85,5,f2c480797b150f1ffde1645edb88c1a682187ecc41e1e032db530044e4e8b590,1,pilot
+57273,Talk of the Nation,"'Mockingbird' Moments: 'Scout, Atticus And Boo'",2010-07-08,2010,2989,2918,103,6,148e9715f75565140bed3a7cfbd37f00a83e76587b1b6a3ac0f9bd4b95a45ddc,1,pilot
+57574,Talk of the Nation,Bourdain's 'Medium Raw' Grilling Of Celebrity Chefs,2010-06-16,2010,5203,5063,151,7,119543e0141105044f59469db78b20ad0a723089e50cc14eceac78962eff188c,2,pilot
+57894,Talk of the Nation,"Former INS, ICE Heads Try To Fix Immigration",2010-06-08,2010,5382,5303,152,9,84b2d4e3f16b35275e0fe91390561c3abc967e6992b03917aa056d38c7177b25,1,pilot
+58447,Talk of the Nation,Finding The Notes Among Us,2010-04-30,2010,844,831,79,3,f360e734b1ef850711ff89c03e2c682f43173bfe6cc4e7ea85e79b4a4b111e43,0,pilot
+58672,Talk of the Nation,"After 18, Foster Kids Face Tough Road Ahead",2010-04-08,2010,5763,5639,189,12,e5fc7a18df6b55516ba3f2fdeadbf786a31aaca80716024eb953ec0ffde59411,2,pilot
+59218,Talk of the Nation,'Burma VJ': Documenting The Saffron Revolution,2010-03-03,2010,2956,2782,101,8,89766b7c9e88e2fa94a375c8ae3ffe813058e176e3f3290f84d10a7a4ed7b333,2,pilot
+59510,Talk of the Nation,Henry Louis Gates Uncovers 'Faces Of America',2010-02-17,2010,4822,4673,146,7,39a3b5ca1d2a96ba1441644b730fa6908766e376095babd2438ce24452eb41c6,1,pilot
+32591,Talk of the Nation,'Small-Press Author' After Winning The Book Award,2011-11-16,2011,2490,2368,82,6,6169e0a90c28ef94f78e58a9eff0f7d03dcdce8475f4c75463c79784b0aa8c52,1,pilot
+33181,Talk of the Nation,Brown University President Simmons Steps Down,2011-10-26,2011,2438,2370,45,5,fc49f2ccc1518acdb7b56fba7768a38aedb18795281080660a4fa42fac3907d4,1,pilot
+33669,Talk of the Nation,"Claire Danes, CIA Agent, Protects The 'Homeland'",2011-09-29,2011,2120,2027,99,7,cfed09447b709bab74d74d1c03b61e3a9dbf1bd0286efc2921a01fa2452a5415,1,pilot
+34356,Talk of the Nation,"'The Help' Draws Audiences, And Ire",2011-08-18,2011,3285,3082,50,9,cd4c23e318f4e58ebc3482fbe79d889cd8825bd623a7d38dc878c20fb498d997,2,pilot
+34722,Talk of the Nation,Little Harmony In The Debt Deal Dance,2011-07-27,2011,5666,5526,198,20,0ec4da58c6c87dacd532d8253c1f90d350a6be78a4ec28528efc36f7b2a32558,1,pilot
+50767,Talk of the Nation,Are Comic Book Geeks Superhero Movie Kryptonite?,2011-06-20,2011,3049,2918,148,14,bdd22f034bf1da232f702a49003082b27859bb78df90499c2279eb08c99569ea,1,pilot
+51677,Talk of the Nation,"Medicine, Murder And The History of Transfusion",2011-04-29,2011,3718,3615,129,6,7ea94106c67327d5cfbce3bb7527bcb757bfdb232f816a0c983766e87a4823c9,3,pilot
+51797,Talk of the Nation,Vetting Memoirs A Tricky Problem For Publishers,2011-04-25,2011,814,799,29,4,471afc300744c73bbff272adf5e16971b4e63d24d2bf40a7eba349448a19a669,1,pilot
+51810,Talk of the Nation,Ecuador Seizes Drug-Running Super Submarine,2011-04-20,2011,2304,2249,59,2,212b453872a8afd4de623336e168ccb49b11fb7d6c64e694358da091bc13b75e,1,pilot
+52274,Talk of the Nation,Did Ancient Eruptions Form Life's Building Blocks?,2011-03-25,2011,1857,1845,54,3,892004221541d5e6e16f3223e6f1fa38e50d249bfbada1b05d7446e4f5092b84,0,pilot
+52301,Talk of the Nation,NASA Probe Goes Into Mercury's Orbit,2011-03-18,2011,2001,1972,76,4,a62cf3e0d4e0e05232002647d9abd96968491b49a4fc38623aa5cdb93a323711,0,pilot
+19298,Talk of the Nation,Living It Up In Space,2012-04-13,2012,3500,3425,73,4,81aad7ce00d8ff8304dd621c01087f6213a14c93f70202e704d817b93eca995e,1,pilot
+4453,Talk of the Nation,"Op-Ed: Nominating Sec. Of State, A Chance To Assess Foreign Policy",2012-12-24,2012,2671,2592,53,4,9412ee2fb80e2a4b2231a2f1ae9ed4d69d08b8e1da1c946f90cd5f91bf16e43d,1,pilot
+4454,Talk of the Nation,The 'Power' To Trade Naughty Habits For Nice Ones,2012-12-24,2012,5685,5388,152,8,1f6d300aaeffaae4f20a6076c7a8d6a812cccfd264ffc423c891597f1fa9598c,4,pilot
+6414,Talk of the Nation,How 9/11 Changed How Americans View The World,2012-09-10,2012,4932,4844,112,6,ee6c5a8dfa5c10835b039b657641107dd4803f6d394d36b739bbbef89fc7bf3c,1,pilot
+6417,Talk of the Nation,Tracking Viruses From Animals To People,2012-09-07,2012,3199,3176,104,4,d90aebbd2e45b8e3dc5b6009d6151ac906d2a5b11a45c97cb5a1c3b53a6bbca1,0,pilot
+7834,Talk of the Nation,"As Colorado River Dries Up, The West Feels The Pain",2012-06-26,2012,5504,5378,118,9,7f4803f918e88353c2a623d808d427ade1d92842d29b95fc89e7e71ceedb8de5,1,pilot
+7952,Talk of the Nation,"Bacterial Armor Imaged, Down To The Details",2012-06-15,2012,1093,1086,30,3,93cca54f32590808a085df234d0634b23d82746d6d1d296f81cf8463bc7a00a5,0,pilot
+8040,Talk of the Nation,What Happens When Two Galaxies Collide?,2012-06-08,2012,2334,2318,58,6,21af5c80c3f1326be96d43f85ca8aaf6578054133b19b02c83f9c8dc3e9ddb44,0,pilot
+8237,Talk of the Nation,Making Summer Jobs Work For Teens,2012-06-04,2012,5374,5282,141,11,05adb37e1a785a10af4c05c3690af27c4c5002496bbd4ab1a2efc2cba87376dc,1,pilot
+8240,Talk of the Nation,Why Ignorance Trumps Knowledge In Scientific Pursuit,2012-06-01,2012,4275,4225,144,7,7e9db6a117c4c2e591d1c74759a873bae05a566bcff49e38e71ef12eb217b44d,0,pilot
+8490,Talk of the Nation,Networks Must Adapt To Decline In TV Viewers,2012-05-21,2012,3175,3054,85,6,3ba4c1692e3ff69d7f4409cf5c99cae47257287c4ac5b313a0d760ef5e48c50f,1,pilot

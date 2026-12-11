@@ -1,0 +1,54 @@
+<section id="bertopic" style="gap:24px">
+<h2>BERTopic: 44 topics grouped by meaning</h2>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:860px;gap:18px">
+<div class="row" style="gap:10px;align-items:center">
+<p class="chip">SBERT (MiniLM)</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip green">UMAP 5-d</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip orange">HDBSCAN</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip purple">c-TF-IDF</p>
+</div>
+<table class="tight">
+<tr class="hd blue"><th style="width:34%">Min cluster size</th><th style="width:20%;text-align:right">Topics</th><th style="width:22%;text-align:right">Outliers</th><th style="width:24%;text-align:right">Mean NPMI</th></tr>
+<tr><td>25</td><td style="text-align:right">116</td><td style="text-align:right">33%</td><td style="text-align:right">0.28</td></tr>
+<tr class="pick"><td>50 (used)</td><td style="text-align:right">44</td><td style="text-align:right">38%</td><td style="text-align:right">0.31</td></tr>
+<tr><td>100</td><td style="text-align:right">22</td><td style="text-align:right">43%</td><td style="text-align:right">0.26</td></tr>
+<tr><td>200</td><td style="text-align:right">3</td><td style="text-align:right">14%</td><td style="text-align:right">0.27</td></tr>
+</table>
+<div class="qa"><p class="q">How many topics?</p><p class="a">HDBSCAN decides. Min cluster size 50 gives 44 topics and the highest NPMI: 0.31, vs 0.26 for NMF and 0.14 for LDA.</p></div>
+<div class="qa"><p class="q">What is new?</p><p class="a">Each crisis gets its own topic (Syria, Libya, Egypt, Iran, Pakistan, Israel–Gaza; NPMI ≥ 0.51), and no call-in or intro topic forms.</p></div>
+</div>
+<div class="col grow" style="gap:6px;align-items:center">
+<img src="/_blob/bae8075aee812ded8965586337e31216" alt="Grouped bar chart of eleven BERTopic topics by program. Pakistan, Egypt and the euro debt crisis are most common in Morning Edition; music (8.7%) and books are most common in All Things Considered; space and science, schools and film are most common in Talk of the Nation." style="width:740px;height:541px;object-fit:contain">
+<p class="small">Selected topics, NPMI in brackets</p>
+</div>
+</div>
+<p class="concl">Same program split as LDA and NMF: foreign crises lean ME, music ATC, science TOTN; 38% of loops stay outliers.</p>
+<div class="foot"><p class="src">12,176 training loops · NPMI (−1 to 1): how much more often a topic’s top-10 words share a loop than chance; same score for LDA, NMF and BERTopic</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+BERTopic groups loops by meaning instead of by word counts. Each loop is turned into a sentence embedding, UMAP squeezes it down to five dimensions, HDBSCAN finds dense groups, and c-TF-IDF picks the words that describe each group. I never set the number of topics: HDBSCAN decides it. I only set the smallest allowed cluster. At 50 loops I get 44 topics with the highest coherence of any model so far, 0.31 against 0.26 for NMF and 0.14 for LDA. Coherence matters because a topic model only gives me a list of words, and that list is useful only if a person can read it as one subject. I have no correct answer for topics, so coherence is my main quality check. I measure it with NPMI: how much more often a topic’s top words appear in the same loop than chance would predict. I use it because it scores LDA, NMF and BERTopic in exactly the same way, and it is the automatic score that agrees best with human judgments of topic quality. The topics are much finer: Syria, Libya, Egypt, Iran, Pakistan and Israel–Gaza each get their own topic. And unlike LDA and NMF, there is no call-in or introduction topic: format talk is either attached to what it is about or left out as an outlier. The program pattern is the same as before: foreign crises show up in Morning Edition, music in All Things Considered, science in Talk of the Nation.
+
+含义（中文）：
+- SBERT (all-MiniLM-L6-v2)：把每个 loop 变成一个 384 维向量，意思相近的 loop 向量也相近。和 LDA/NMF 不同，它看的是语义，不是数词。
+- UMAP：把 384 维降到 5 维，同时保留“谁和谁近”的结构，方便聚类。
+- HDBSCAN：基于密度的聚类，不需要事先给 K，topic 数量由数据决定；太稀疏、不属于任何簇的 loop 被标成 outlier（topic −1）。
+- c-TF-IDF：把同一个 topic 的 loops 合成一篇“伪文档”，找出在这个 topic 里常见、在其他 topic 里少见的词，作为 topic 关键词。
+- Min cluster size：一个 topic 至少要有多少个 loop。我们唯一调的参数。25 → 116 个 topic，50 → 44 个，100 → 22 个，200 → 只剩 3 个。选 50，因为 mean NPMI 最高（0.31），类似前面用 NPMI 曲线选 K 的逻辑。
+- Outliers 38%：这些 loop 没被分进任何 topic。核对过：call-in、sign-off 等 format loops 和泛泛的对话更常被归为 outlier（约 43–45%），实质主题的 loops 约 34%。所以 BERTopic 没有单独的 format topic，但它把将近四成的数据放在一边，这是代价。
+- 为什么 topic coherence 重要：
+  (1) Topic model 的输出只是一串词。只有当这些词一起读起来像“同一件事”，这个 topic 才能被解释、被命名、被用来回答“节目在讲什么”。不 coherent 的 topic（例如 people·lot·say）对研究问题没有用。
+  (2) Topic 没有标准答案（没有 ground truth），不能算 accuracy，所以 coherence 是我们主要的无监督质量检查。
+  (3) 模型自带的目标不能代替它：Chang et al. 2009（“Reading Tea Leaves”）发现 held-out perplexity 更好的 LDA，人反而觉得 topic 更难懂。NMF 的 reconstruction error 也是一样，只说明拟合得好，不说明好读。
+- NPMI 定义：NPMI(wᵢ,wⱼ) = log[P(wᵢ,wⱼ) / (P(wᵢ)P(wⱼ))] ÷ (−log P(wᵢ,wⱼ))。P 是在 12,176 个训练 loops 里，出现该词（或两个词同时出现）的 loop 比例。范围 −1 到 1：1 = 总是一起出现，0 = 和随机一样，−1 = 从不一起出现。一个 topic 的 NPMI = top-10 词 45 对的平均。
+- 为什么选 NPMI 这个指标：
+  (1) 和人的判断最一致：Lau et al. 2014 比较了多种自动指标，NPMI 和人对 topic 可解释性的打分相关性最高。
+  (2) 模型无关：只需要 top words 和语料，不依赖模型内部的概率。LDA（概率）、NMF（矩阵分解）、BERTopic（embedding 聚类）目标完全不同，NPMI 是唯一能放在同一把尺子上比较的分数。
+  (3) 归一化：普通 PMI 没有上下界，而且偏向罕见词（两个罕见词偶然一起出现一次 PMI 就很高）。NPMI 固定在 −1 到 1，不同 topic、不同模型之间可以直接比较。
+  (4) 局限：NPMI 只看共现，不看 topic 是否有意义。重复内容也能抬高分数（如 Freud/cocaine 重播 topic）。所以我们同时读 topic 词和例句，不只看分数。
+- 括号里的数字是该 topic 的 NPMI，和 LDA/NMF 用的是同一个计算方法，所以可以直接比。
+- 柱状图：每个节目的 loops 中，属于这个 topic 的比例。Pakistan 在 ME 是 3.0%、TOTN 只有 0.3%；Music 在 ATC 是 8.7%；Space & science 在 TOTN 是 2.8%、ME 只有 0.2%。和 LDA、NMF 的结论一致：ME 偏国际硬新闻，ATC 偏文化，TOTN 偏科学与对话。
+- 一个小问题：有一个 topic（Freud、cocaine）是同一期节目重播造成的重复内容，和之前发现的 near-duplicate 一致。</aside>
+</section>

@@ -1,0 +1,7 @@
+Fitted on 100 document units from 100 transcripts; K-means k = 50 . Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+Fitted on 817 loop units from 100 transcripts; K-means k = 60 . Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+Fitted on 12176 loop units from 1350 transcripts; K-means k = 50 . Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+Saved outputs/pilot_report_kmsel/answers.md
+Saved outputs/pilot_report_loop/answers.md
+Saved outputs/main_report_loop_dev/answers.md
+== done Tue Nov 24 12:12:11 PST 2026

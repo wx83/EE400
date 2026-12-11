@@ -1,0 +1,5 @@
+model,k,seed,document_npmi,topic_diversity,stability_jaccard,reconstruction_error,validation_perplexity
+lda,6,0,0.09455967254924386,0.65,,,
+nmf,6,0,0.24076242372589496,0.9666666666666667,,9.187114607074626,
+lda,8,0,0.10004164736400456,0.6,,,
+nmf,8,0,0.2074135414913868,0.9625,,9.042354633664022,

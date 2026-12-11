@@ -1,0 +1,49 @@
+<section id="kmfound" style="gap:32px">
+<h2>K-means found 50 topics: 30 accurate, 20 inaccurate</h2>
+<div class="row" style="gap:56px;align-items:flex-start">
+<div class="col" style="width:760px;gap:20px">
+<div class="qx"><p class="q">Q1 · How many topics did k-means find in our data?</p><p class="a"><b>50 clusters.</b> k = 50 had the highest mean cosine silhouette (0.196) of 18 values, k = 2–150, 5 seeds each.</p></div>
+<div class="qx"><p class="q">Q2 · How many topics were accurate? Inaccurate?</p><p class="a"><b>Accurate: 30</b> (57% of loops). <b>Inaccurate: 20</b> (43%): 7 format, 9 generic talk, 4 mixed.</p></div>
+<div class="row" style="gap:20px">
+<div class="card grow" style="padding:12px 20px"><p class="num">30</p><p class="small ink">accurate: a nameable subject</p></div>
+<div class="card off grow" style="padding:12px 20px"><p class="num">7</p><p class="small ink">format: call-in, sign-off, segment</p></div>
+</div>
+<div class="row" style="gap:20px">
+<div class="card orange grow" style="padding:12px 20px"><p class="num">9</p><p class="small ink">generic talk: no subject</p></div>
+<div class="card pink grow" style="padding:12px 20px"><p class="num">4</p><p class="small ink">mixed: unrelated subjects</p></div>
+</div>
+</div>
+<div class="col grow" style="gap:18px">
+<p class="label">THE GOOD · accurate subject clusters</p>
+<div class="row" style="flex-wrap:wrap;gap:12px">
+<p class="chip">iran · nuclear</p>
+<p class="chip">romney · campaign</p>
+<p class="chip">space · nasa</p>
+<p class="chip">school · teachers</p>
+<p class="chip">music · song</p>
+<p class="chip">energy · solar</p>
+</div>
+<p class="label" style="color:#B6815F">THE BAD · inaccurate clusters</p>
+<div class="row" style="flex-wrap:wrap;gap:12px">
+<p class="chip off">hi · line · caller</p>
+<p class="chip off">good · luck · bye</p>
+<p class="chip off">political · junkie</p>
+<p class="chip orange">things · people</p>
+<p class="chip orange">actually · different</p>
+<p class="chip pink">new · york · city</p>
+</div>
+<div class="card plain" style="margin-top:8px"><h3>Also bad: one subject, many clusters</h3><p class="small ink">US politics is split over 5 clusters (#14, #20, #34, #39, #45); Middle East and wars over 6 (#2, #6, #16, #18, #41, #47).</p></div>
+</div>
+</div>
+<p class="concl">The good: 30 real subjects. The bad: 43% of loops are format or small talk, and big subjects are split.</p>
+<div class="foot"><p class="src">LSA (50 dims) + K-means on 12,176 training loops · readings from top-10 centroid terms and 3 nearest loops</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+I clustered all 12,176 training loops with K-means. Each loop is a TF-IDF vector reduced to 50 LSA dimensions. I tried 18 values of k from 2 to 150, five seeds each, and kept the k with the highest average silhouette: k = 50. To judge accuracy I read every cluster's top words and the three loops closest to its centre. Thirty of the fifty clusters name a real subject: Iran's nuclear program, the Romney campaign, NASA, schools, music, sports, energy. That is the good part. The bad part is the other twenty. Seven are show format: call-in greetings, sign-offs, and named segments like Political Junkie. Nine are generic conversation with no subject, and four mix unrelated subjects. Together they hold 43% of the loops. Even the good clusters are too fine: US politics is spread across five clusters and the Middle East across six.
+
+含义（中文）：
+- Q1 找到多少 topic：k = 50。k 是在 2–150 的 18 个候选里，选 mean cosine silhouette 最高的（0.196），每个 k 跑 5 个 seed；k = 50 的 seed ARI = 0.81，说明换 seed 结果基本一致。
+- Accurate / inaccurate 怎么判：看每个 cluster 的 centroid top-10 词，加上离 centroid 最近的 3 个 loop 的节目标题。能用几个词命名一个新闻主题 = accurate (C)；否则分成 format (F)、generic talk (G)、mixed (M)。这是根据 top terms 和例子做的阅读（由 Claude 起草），不是独立人工标注，需要我自己确认。
+- Q2 准/不准：30 个 accurate，占 57% 的 loops；20 个 inaccurate 占 43%：format 7 个（13%），generic 9 个（23%），mixed 4 个（7%）。
+- Format 例子：#49 hi/line/caller（TOTN call-in），#22 good luck/bye（结束语），#25 Political Junkie（TOTN 固定栏目，主持人 Ken Rudin）。
+- 另一个问题是“过度切分”：同一大主题被拆成多个 cluster，例如政治有 5 个，中东/战争有 6 个。k 大时 silhouette 高，但人读起来冗余。</aside>
+</section>

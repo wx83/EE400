@@ -1,0 +1,17 @@
+model_key,topic,top_words,document_npmi
+lda_k8_seed0,0,"water, energy, actually, space, things, time, big, little, oil, lot",0.08542339363352143
+lda_k8_seed0,1,"people, new, city, year, years, lot, state, home, day, car",0.09735677391376164
+lda_k8_seed0,2,"president, obama, party, republican, romney, political, republicans, people, said, house",0.2511072351906576
+lda_k8_seed0,3,"people, war, military, afghanistan, said, iraq, say, time, government, pakistan",0.16377460309117772
+lda_k8_seed0,4,"people, did, way, say, lot, book, time, things, little, said",0.09192208425355113
+lda_k8_seed0,5,"today, new, email, news, hi, time, washington, conversation, ph, website",0.18473859604588133
+lda_k8_seed0,6,"says, people, country, government, world, american, states, news, new, china",0.1665382966115493
+lda_k8_seed0,7,"people, lot, say, school, things, years, make, work, way, case",0.10539418572224832
+nmf_k8_seed0,0,"people, lot, say, things, different, way, need, work, make, feel",0.12221256419168437
+nmf_k8_seed0,1,"new, today, news, york, washington, nice, joins, email, website, join",0.3020198754633637
+nmf_k8_seed0,2,"party, republican, republicans, senate, democrats, tea, state, democratic, governor, house",0.3645073732539524
+nmf_k8_seed0,3,"romney, president, obama, mitt, campaign, gingrich, said, barack, newt, debate",0.3492640226786446
+nmf_k8_seed0,4,"money, year, percent, says, jobs, tax, economy, new, government, energy",0.19164491027968128
+nmf_k8_seed0,5,"war, states, united, iran, military, government, afghanistan, pakistan, country, israel",0.26178625945687756
+nmf_k8_seed0,6,"school, kids, students, parents, teachers, children, schools, high, college, teacher",0.32924050320702736
+nmf_k8_seed0,7,"did, little, book, time, way, things, actually, said, good, great",0.08285128459115804

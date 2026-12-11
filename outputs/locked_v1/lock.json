@@ -1,0 +1,26 @@
+{
+  "thresholds": {
+    "nmf_k8_seed0": 0.15,
+    "lda_k8_seed0": 0.2
+  },
+  "categories": [
+    "POLITICS",
+    "WORLD",
+    "BUSINESS",
+    "HEALTH",
+    "SCI_TECH",
+    "CULTURE",
+    "SOCIETY",
+    "ENVIRONMENT",
+    "OTHER"
+  ],
+  "validation_n": 100,
+  "selection_metric": "macro_f1_supported_union",
+  "baseline_category": "POLITICS",
+  "human_map_notice": "Mappings require human review of training examples, never test labels.",
+  "hashes": {
+    "artifacts.joblib": "5d09b71abd3aa4e6b5375cfb6c13237b5325100e08bb5df5013de60931e79543",
+    "topic_category_map.json": "2dd4be96c16240ddf5b2738f9228ec62caa8a643e7a8ce2e0066a36513b9581e",
+    "documents.jsonl": "e1826e5715fda570275c2d7b5b7f95ce93b6aed04e5b5b1faffc3b31b8bd87da"
+  }
+}

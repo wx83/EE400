@@ -1,0 +1,35 @@
+<section id="lda" style="gap:24px">
+<h2>Method 2 · LDA (K = 8): soft mixtures, low coherence</h2>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:720px;gap:14px">
+<img src="/_blob/0504b6134c85cc1295bf23bd0efaf9a5" alt="Grouped bar chart: share of each program’s training loops in which each of the eight LDA topics has the largest weight, for Morning Edition, All Things Considered and Talk of the Nation. Reported foreign news and wars are highest in Morning Edition; the call-in topic and generic conversation are highest in Talk of the Nation." style="width:720px;height:410px;object-fit:contain">
+<p class="small">Share of each program’s loops where the topic has the largest weight</p>
+<div class="qa"><p class="q">Why K = 8?</p><p class="a">NPMI peaks at K = 12 (0.156) but stability falls from 0.50 to 0.39, and 4 of the 12 topics turn mixed. Eight topics match the eight codebook categories.</p></div>
+</div>
+<div class="col grow" style="gap:14px">
+<table class="tight">
+<tr class="hd blue"><th style="width:40%">Topic (draft reading)</th><th style="width:44%">Top terms</th><th style="width:16%;text-align:right">NPMI</th></tr>
+<tr><td>US politics</td><td>president, obama, romney</td><td style="text-align:right">0.25</td></tr>
+<tr class="fmt"><td>Call-in / intro format</td><td>today, email, hi</td><td style="text-align:right">0.19</td></tr>
+<tr><td>Reported foreign news</td><td>says, country, government</td><td style="text-align:right">0.17</td></tr>
+<tr><td>Wars</td><td>war, military, afghanistan</td><td style="text-align:right">0.16</td></tr>
+<tr><td>Mixed: law, health, school</td><td>school, case, work</td><td style="text-align:right">0.11</td></tr>
+<tr><td>Local life, economy</td><td>city, state, home</td><td style="text-align:right">0.10</td></tr>
+<tr><td>Generic talk; arts</td><td>book, way, things</td><td style="text-align:right">0.09</td></tr>
+<tr><td>Science, energy</td><td>water, energy, space</td><td style="text-align:right">0.09</td></tr>
+</table>
+<div class="qa"><p class="q">What LDA showed</p><p class="a">Foreign news dominates 18% of ME loops vs 4% of TOTN; the call-in topic 9% of TOTN vs 2% of ME. Two generic topics cover 45% of all loops.</p></div>
+</div>
+</div>
+<p class="concl">Conclusion: LDA separates format from subject and gives soft mixtures, but mean NPMI 0.14 is the lowest of all models because conversation words dominate.</p>
+<div class="foot"><p class="src">Word counts, batch variational Bayes, α = β = 1/K, 5 seeds per K on 12,176 training loops · readings drafted by Claude from top terms and top loops</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+LDA treats each loop as a mixture of topics and each topic as a distribution over words. I swept K from 4 to 20 with five seeds. Coherence was highest at twelve, but stability dropped and four of the twelve topics turned into mixtures, so I kept eight, which also matches the eight codebook categories. The eight topics split into one tight political topic, a call-in format topic, reported foreign news, wars, and then four weaker topics dominated by conversation words. The program chart answers question three: reported foreign news and wars are Morning Edition’s language, call-ins and open conversation are Talk of the Nation’s. The main weakness is coherence: 0.14 on average, because two generic topics cover almost half of all loops.
+
+含义（中文）：
+- LDA 用词频（counts），每个 loop 是 K 个 topic 的混合，每个 topic 是词的概率分布；α = β = 1/K。
+- 选 K：NPMI K=12 最高（0.156），但 seed stability 从 0.50 掉到 0.39，并且 4 个 topic 变混合（其中一个围绕重播的重复访谈）。K=8 每个 topic 都能命名，并对应 codebook 的 8 类。
+- Held-out perplexity 随 K 单调上升，偏向最小 K，不能单独用来选 K。
+- 表里的 reading 是 Claude 起草的；学生应确认或改名。
+- 节目差异：T6 reported news 在 ME 17.9%、TOTN 4.4%；T5 call-in 在 TOTN 8.6%、ME 1.6%；T4+T7 generic 占全部 loops 45%，这是 diversity 低的原因。</aside>
+</section>

@@ -1,0 +1,32 @@
+<section id="prep" style="gap:28px">
+<h2>Data cleaning and preprocessing: what changed, for which model</h2>
+<p class="road"><b>PREPARE</b> → EXPLORE → CLASSIFY → SYNTHESIZE</p>
+<div class="row" style="gap:36px;align-items:flex-start">
+<table class="tight" style="width:980px">
+<tr class="hd blue"><th style="width:44%">Step</th><th style="width:30%">Why</th><th style="width:13%;text-align:center">K-means LDA NMF</th><th style="width:13%;text-align:center">BERTopic zero-shot</th></tr>
+<tr><td>Drop duplicates, HTML, promo turns, host names, URLs</td><td>Boilerplate would become a topic</td><td class="chk" style="background:#E8EFF4">yes</td><td class="chk" style="background:#E8EFF4">yes</td></tr>
+<tr><td>Cut into host → guest loops (≥ 50 words)</td><td>A loop has one subject</td><td class="chk" style="background:#E8EFF4">yes</td><td class="chk" style="background:#E8EFF4">yes</td></tr>
+<tr><td>Lowercase; letters only; stopwords + 42 fillers removed</td><td>Count models see only frequencies</td><td class="chk" style="background:#E8EFF4">yes</td><td class="chk" style="color:#9A9A9A">—</td></tr>
+<tr><td>Vocabulary 10,000 terms (in ≥ 2 loops, ≤ 90%)</td><td>Rare and universal words carry no topic</td><td class="chk" style="background:#E8EFF4">yes</td><td class="chk" style="color:#9A9A9A">—</td></tr>
+<tr><td>Counts → LDA · TF-IDF → NMF · LSA 50-d → K-means</td><td>Each model has its own weighting</td><td class="chk" style="background:#E8EFF4">yes</td><td class="chk" style="color:#9A9A9A">—</td></tr>
+<tr><td>Full sentences, nothing removed</td><td>Transformers need word order</td><td class="chk" style="color:#9A9A9A">—</td><td class="chk" style="background:#E8EFF4">yes</td></tr>
+</table>
+<div class="col grow" style="gap:16px">
+<div class="card plain"><h3>Before → after: one TOTN turn</h3>
+<p class="small ink">“…That’s, of course, John Lindsay. Our guest political junkie Ron Elving is with us. 800-989-8255. You’re listening to TALK OF THE NATION from NPR News.”</p>
+<p class="small ink"><span class="strike">Whole turn removed</span> · 5,610 → 5,499 words · the guest mention goes with it</p></div>
+<div class="card off"><h3>30-record audit</h3><p class="small ink"><span class="hl">14 still had call-in boilerplate</span>; 3 lost real text. v2 will cut by sentence.</p></div>
+</div>
+</div>
+<ul class="take"><li><span class="hl">Only the word-count models get heavy filtering</span>; BERTopic and zero-shot read the cleaned sentences as they are.</li><li>The boilerplate that survived cleaning <span class="hl">comes back later as format topics</span> in every word-count model.</li></ul>
+<div class="foot"><p class="src">Cleaning log: outputs/main/cleaning_audit.csv · transcript median 775 words raw → 765 clean · 12,176 training loops</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Before any modelling, the text went through six steps, and not every step applies to every model. For everything, I removed duplicates, promotional and contact lines, host names and web addresses, and cut each transcript into host-and-guest loops of at least fifty words. For the word-count models, K-means, LDA and NMF, I also lowercased, kept only alphabetic tokens, removed English stopwords plus forty-two conversational fillers like “yeah” and “you know”, and kept a vocabulary of ten thousand terms that appear in at least two loops and at most ninety percent of them. The transformer models, BERTopic and zero-shot, got the cleaned loops as full sentences, because they need word order. The example on the right shows the cost of a blunt rule: the promo line was removed together with the whole turn, so the mention of the guest went with it. An audit of thirty records later found that nearly half still had call-in boilerplate. That leftover is exactly what the models later found as format topics.
+
+含义（中文）：
+- 满足 guideline 的 data preparation 四点：步骤 + 原因；vectorization 和过滤后词表大小（10,000，触顶）；单个文档 before/after 例子；哪些步骤用于哪些模型。
+- 词表参数：min_df = 2、max_df = 0.9、max_features = 10,000；42 个 filler 词是 npr_pipeline.py 的 EXTRA 列表。
+- Before/after 例子来自 outputs/main/cleaning_audit.csv（id 53756）。PROMO 规则整段删除，连带删掉 John Lindsay、Ron Elving 的实质内容，这是 audit D6 里 3/30 的"误删"之一，如实承认。
+- BERTopic 和 zero-shot 用的是同一份 cleaned loop text（segments_loop.jsonl 的 text 字段），但不做 stopword、词表过滤。
+- Audit 是在 locked_v1 评估之后做的（14/30 残留 boilerplate），所以 v1 结果带有已知的清洗噪声。</aside>
+</section>

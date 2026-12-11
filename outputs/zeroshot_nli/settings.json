@@ -1,0 +1,14 @@
+{
+ "labels": {
+  "POLITICS": "politics, elections and government",
+  "WORLD": "international affairs, war and diplomacy",
+  "BUSINESS": "business, the economy and jobs",
+  "HEALTH": "health and medicine",
+  "SCI_TECH": "science and technology",
+  "CULTURE": "arts, books, music, film and sports",
+  "SOCIETY": "education and social issues",
+  "ENVIRONMENT": "the environment, climate and natural disasters"
+ },
+ "template": "This conversation is about {}.",
+ "model": "facebook/bart-large-mnli"
+}

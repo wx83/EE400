@@ -1,0 +1,25 @@
+== regression: refactored prepare must reproduce v1 pilot Sat Nov 21 22:10:28 PST 2026
+split                  pilot
+program                     
+All Things Considered     33
+Morning Edition           34
+Talk of the Nation        33
+Saved outputs/_regress_pilot ; inspect cleaning_audit.csv before proceeding.
+REGRESSION OK: identical documents.jsonl
+== segment pilot Sat Nov 21 22:11:50 PST 2026
+split
+pilot    817
+Saved outputs/pilot/segments_loop.jsonl
+== segment main Sat Nov 21 22:11:58 PST 2026
+split
+test            395
+train         12176
+validation      939
+Saved outputs/main/segments_loop.jsonl
+== fit pilot, document unit + K-means selection Sat Nov 21 22:12:16 PST 2026
+Fitted on 100 document units from 100 transcripts; K-means k = 15 . Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+Saved outputs/pilot_report_kmsel/answers.md
+== fit pilot, loop unit + K-means selection Sat Nov 21 22:12:27 PST 2026
+Fitted on 817 loop units from 100 transcripts; K-means k = 15 . Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+Saved outputs/pilot_report_loop/answers.md
+== done Sat Nov 21 22:12:53 PST 2026

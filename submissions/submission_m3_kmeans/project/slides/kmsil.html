@@ -1,0 +1,19 @@
+<section id="kmsil" style="gap:24px">
+<h2>Best silhouettes are named subjects; worst are small talk</h2>
+<img src="/_blob/ce0cf33dcace50931d8e3ce00ae8ed27" alt="Bar chart of mean cosine silhouette for all 50 K-means clusters, sorted from highest to lowest and coloured by reading. Highest: #16 Iran nuclear 0.42, #37 Science Friday 0.39 (a format cluster), #34 Romney campaign 0.39. Lowest: #26 Thanks Neal 0.08, #11 Life stories 0.05, #42 actually 0.01. Most generic-talk clusters sit below the all-loop mean of 0.196." style="width:1664px;height:420px;object-fit:contain">
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="qx grow"><p class="q">Q3 · Where were the best silhouette scores? What do they tell us?</p><p class="a"><b>#16 Iran nuclear 0.42, #34 Romney campaign 0.39, #48 Music 0.37.</b> Unique names make tight, real subjects. But the Science Friday segment (#37) also scores 0.39: a high score does not prove a meaningful topic.</p></div>
+<div class="qx orange grow"><p class="q">Q4 · Where were the worst silhouette scores? What do they tell us?</p><p class="a"><b>#42 “actually” 0.01, #11 Life stories 0.05, #26 Thanks “Neal” 0.08.</b> Small talk and broad subjects have no centre: 53% of #42’s loops are closer to another cluster.</p></div>
+</div>
+<div class="foot"><p class="src">Cosine silhouette on all 12,176 training loops (LSA space) · dotted line: mean of all loops, 0.196</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+The silhouette score asks, for each loop, whether it sits closer to its own cluster than to the next nearest one. One means clearly separated, zero means on the border, negative means it probably belongs elsewhere. The best clusters are about named things: Iran’s nuclear program at 0.42 and the Romney campaign at 0.39. Words like Iran, sanctions, Romney and Gingrich appear almost nowhere else, so these clusters are tight islands. But silhouette measures words, not meaning: the Science Friday segment scores just as high, because its vocabulary, the show’s website and host names, is just as unique. At the bottom are generic talk and sign-offs. The “actually, different, make” cluster scores 0.01, and more than half of its loops are closer to another cluster. Life stories, a real but broad subject, scores 0.05 because it overlaps with books and family. Overall the average is only 0.196, so most clusters overlap.
+
+含义（中文）：
+- Silhouette s = (b − a) / max(a, b)：a = 一个 loop 到同 cluster 其他 loops 的平均 cosine 距离，b = 到最近的另一个 cluster 的平均距离。范围 −1 到 1：接近 1 = 分得开，0 = 在边界，负数 = 更像别的 cluster。这里是全部 12,176 个训练 loops 的 silhouette，在 LSA 50 维空间算的；每个柱子是一个 cluster 的平均值。
+- Q3 最好的分数：#16 Iran nuclear 0.42，#34 Romney campaign 0.39，#48 Music 0.37，#0 Space/NASA 0.36。说明：有专有名词/独特词汇的主题最容易分开，这些 topic 是“真的”而且边界清楚。
+- 但 #37 Science Friday（TOTN 的固定栏目，是 format 不是 subject）也有 0.39，#25 Political Junkie 0.35。说明 silhouette 只衡量用词是否独特，不衡量是不是有意义的新闻主题。高分 ≠ 好 topic。
+- Q4 最差的分数：#42 “actually, different, make” 0.008，其中 53% 的 loops silhouette 小于 0；#11 Life stories 0.045（31% 为负）；#26 结束语“thanks, Neal”0.079（Neal Conan 是 TOTN 主持人）。说明：口语词、客套话在所有对话里都有，没有中心，cluster 只是把剩下的 loops 装在一起；Life stories 是真主题但太宽，和 Books (#24)、Kids & family (#3) 重叠。
+- 分组平均：accurate 0.24，format 0.21，mixed 0.21，generic 0.11。整体 0.196 低于 0.25，按常用经验属于“结构很弱”。
+- 颜色和第 1 页一致：蓝 = accurate，灰虚线 = format，橙 = generic，粉 = mixed。</aside>
+</section>

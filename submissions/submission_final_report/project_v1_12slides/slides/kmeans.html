@@ -1,0 +1,25 @@
+<section id="kmeans" style="gap:28px">
+<h2>Method 1 · LSA + K-means: a map of the data, not a topic model</h2>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:1000px;gap:6px">
+<img src="/_blob/cc5066332c83b4bd8afddeee25791e68" alt="Bar chart of mean cosine silhouette for all 50 K-means clusters, sorted from highest to lowest and coloured by reading: blue coherent subjects, dashed grey format, orange generic talk, pink mixed. Highest: #16 Iran nuclear 0.42, #37 Science Friday 0.39, #34 Romney campaign 0.39. Lowest: #26 Thanks Neal 0.08, #11 Life stories 0.05, #42 actually 0.01. Dotted line: mean of all loops, 0.196." style="width:1000px;height:362px;object-fit:contain">
+<p class="small">Mean silhouette per cluster; blue = coherent subject, dashed = format, orange = generic talk, pink = mixed</p>
+</div>
+<div class="col grow" style="gap:16px">
+<div class="qa"><p class="q">How many topics?</p><p class="a"><b>50 clusters</b>: highest mean cosine silhouette (0.196) of 18 values of k from 2 to 150, 5 seeds each.</p></div>
+<div class="qa"><p class="q">Accurate vs inaccurate</p><p class="a"><b>30 accurate</b> (57% of loops). <b>20 inaccurate</b> (43%): 7 format, 9 generic talk, 4 mixed.</p></div>
+<div class="qa"><p class="q">Best and worst silhouette</p><p class="a">Best: Iran nuclear 0.42, Romney 0.39: unique names. Worst: “actually” 0.01, Life stories 0.05: no centre.</p></div>
+</div>
+</div>
+<p class="concl">Conclusion: hard clusters over-split big subjects and reward unique words; K-means told us to strip format text and filler words before topic modelling.</p>
+<div class="foot"><p class="src">TF-IDF → LSA (50 dims) → L2-normalised → K-means on 12,176 training loops · readings drafted from top-10 centroid terms and 3 nearest loops</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+The first model was K-means on a 50-dimensional LSA projection of TF-IDF. I swept k from 2 to 150 and kept the k with the highest silhouette, which was 50. Reading each cluster’s top words and nearest loops, 30 of the 50 are real subjects: Iran’s nuclear programme, the Romney campaign, NASA, schools, music. The other 20 are show format, generic talk or mixtures, and they hold 43 percent of the loops. The silhouette chart shows the pattern: named subjects on the left score high, generic chatter on the right scores near zero, and a radio segment like Science Friday scores as high as Iran because its vocabulary is just as unique. So silhouette measures word uniqueness, not meaning. K-means also split politics into five clusters and the Middle East into six. Its real value was diagnostic: it showed me what to clean and which filler words to remove.
+
+含义（中文）：
+- k = 50 是用 silhouette 选的；silhouette 0.196 整体偏低（通常小于 0.25 算结构弱），说明 cluster 之间重叠大。
+- 30 / 7 / 9 / 4 是 Claude 根据 top terms 和最近的 3 个 loop 起草的阅读判断，学生确认，不是独立人工标注。
+- 最好的 cluster 都有专有名词；但 Science Friday 这个 format 栏目也得 0.39，所以 silhouette 高不等于是有意义的主题。
+- 最差的 #42 "actually" 有 53% 的 loop 更接近别的 cluster。
+- 对下一步的影响：清掉 call-in / sign-off / 栏目名；把 actually、lot、things 加入 stopwords；改用允许混合的 LDA/NMF，K 取 8 左右。</aside>
+</section>

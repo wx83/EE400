@@ -1,0 +1,11 @@
+data/
+.venv*/
+.py312/
+hf_models/
+__pycache__/
+*.joblib
+*.npy
+documents.jsonl
+segments_loop.jsonl
+cleaning_audit.csv
+*.zip

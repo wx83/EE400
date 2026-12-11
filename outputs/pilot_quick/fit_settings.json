@@ -1,0 +1,13 @@
+{
+  "topics": [
+    6,
+    8
+  ],
+  "seeds": [
+    0
+  ],
+  "iterations": 10,
+  "train_n": 100,
+  "validation_n": 0,
+  "test_used": false
+}

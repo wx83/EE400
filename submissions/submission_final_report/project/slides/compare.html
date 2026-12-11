@@ -1,0 +1,23 @@
+<section id="compare" style="gap:28px">
+<h2>Comparing the five methods</h2>
+<table class="tight">
+<tr class="hd blue"><th style="width:14%">Method</th><th style="width:15%">Representation</th><th style="width:8%">Topics</th><th style="width:9%">NPMI</th><th style="width:12%">Test F1 micro / macro</th><th style="width:21%">What it got right</th><th style="width:21%">What went wrong</th></tr>
+<tr><td>K-means (LSA)</td><td>TF-IDF → 50-d LSA, cosine</td><td>50</td><td>sil. 0.20</td><td>not evaluated</td><td>Fast map of the data; exposed format and filler clusters</td><td>Hard clusters; over-splits big subjects; 43% of loops in bad clusters</td></tr>
+<tr><td>LDA</td><td>Word counts, mixture</td><td>8</td><td>0.14</td><td>0.47 / 0.39</td><td>Soft topic mixtures; found science and health</td><td>Lowest coherence; 45% of loops generic; no culture/society topic</td></tr>
+<tr><td>NMF</td><td>TF-IDF, factorization</td><td>12</td><td>0.26</td><td>0.56 / 0.37</td><td>Sharp named-entity topics; separates 3 kinds of format</td><td>No health, science or environment topic at K = 8</td></tr>
+<tr><td>BERTopic</td><td>SBERT → UMAP → HDBSCAN</td><td>44</td><td>0.31</td><td>not mapped</td><td>Highest coherence; one topic per crisis; no format topic</td><td>38% of loops left as outliers; one rebroadcast topic</td></tr>
+<tr><td>Zero-shot NLI</td><td>bart-large-mnli entailment</td><td>8 given</td><td>—</td><td>0.58 / 0.52</td><td>Multi-label; recall 0.70; every category covered</td><td>Over-calls health and environment (P 0.50)</td></tr>
+<tr><td>Zero-shot embedding</td><td>MiniLM cosine to codebook</td><td>8 given</td><td>—</td><td>0.65 / 0.60</td><td>Best F1; precision 0.86; nothing tuned</td><td>One label per transcript; recall 0.52</td></tr>
+</table>
+<p class="concl">Discovery: BERTopic is most coherent, NMF most readable. Labelling: zero-shot beats topic-to-category mapping because it has no coverage gaps.</p>
+<div class="foot"><p class="src">NPMI on 12,176 training loops · F1 on the 50 locked_v1 test transcripts vs LLM reference labels · LDA and NMF F1 are the v1 document-level K = 8 models</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Putting the five methods side by side. K-means was a quick map: it never became a classifier, but it showed me the format and filler clusters to remove. LDA gave soft mixtures but the lowest coherence, 0.14, because nearly half the loops fell into generic topics. NMF was the most readable word-count model, 0.26, with sharp topics around names like Romney or Political Junkie, but at K equals 8 it had no health, science or environment topic. BERTopic had the highest coherence, 0.31, one topic per foreign crisis and no format topic, at the price of 38 percent outliers. For labelling transcripts with the codebook, zero-shot classification beat the topic-to-category mapping on macro-F1, 0.52 to 0.60 against 0.37 to 0.39, because it gives every category a chance. The embedding variant is the most precise; NLI finds more labels but over-calls health and environment.
+
+含义（中文）：
+- NPMI 列是同一把尺子：LDA 0.14 < NMF 0.26 < BERTopic 0.31。K-means 没有 NPMI，填的是 silhouette 0.196。
+- Test F1 只有四个方法有：LDA/NMF 是 v1 文档级 K=8 模型；loop 级 NMF K=12 和 BERTopic 没有映射到 codebook 测试，所以写 not mapped / not evaluated，不能补数。
+- Macro-F1 差距的原因：topic → category 映射有 coverage gap（有的类别没有对应 topic，F1 = 0）；zero-shot 每个类别都能预测。
+- 两种 zero-shot 错误类型不同：embedding 只给 1 个标签（precision 0.86，recall 0.52）；NLI 多标签（recall 0.70），但 HEALTH 预测 19 次真实 7 次，ENVIRONMENT 预测 16 次真实 3 次。
+- n = 50，labels 是 LLM 生成的，所以结论是“强提示”，不是显著性结论。</aside>
+</section>

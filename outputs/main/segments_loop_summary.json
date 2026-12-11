@@ -1,0 +1,40 @@
+{
+  "unit": "host->interviewee loop",
+  "documents": 1500,
+  "segments": 13510,
+  "backchannel_words": 5,
+  "min_loop_words": 50,
+  "loops_per_document": {
+    "count": 1500.0,
+    "mean": 9.01,
+    "std": 10.64,
+    "min": 1.0,
+    "25%": 1.0,
+    "50%": 5.0,
+    "75%": 14.0,
+    "max": 65.0
+  },
+  "words_per_loop": {
+    "count": 13510.0,
+    "mean": 186.4,
+    "std": 186.9,
+    "min": 50.0,
+    "10%": 66.0,
+    "50%": 138.0,
+    "90%": 346.0,
+    "max": 8630.0
+  },
+  "segments_by_split": {
+    "train": 12176,
+    "validation": 939,
+    "test": 395
+  },
+  "loops_without_guest_words": 115,
+  "loops_without_host_words": 3,
+  "host_source_documents": {
+    "label": 1475,
+    "first_speaker": 25
+  },
+  "text_reproduction_check": "all documents: concatenated loops == documents.jsonl text",
+  "rule": "Split is inherited from the parent transcript; never split loops of one transcript across train/validation/test."
+}

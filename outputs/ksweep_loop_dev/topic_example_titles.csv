@@ -1,0 +1,302 @@
+model,k,topic,loop_id,title,program,weight
+lda,4,0,7205_L011,"Who Makes Stuff Up, And Why They Do It",Talk of the Nation,0.9985334139322568
+lda,4,0,59504_L011,2010 Olympics: Highs And Lows Of Week One,Talk of the Nation,0.997916566922192
+lda,4,1,109470_L000,"CDC: Obesity Is A ""Major Public Health Threat""",Morning Edition,0.9973429010737531
+lda,4,1,121878_L000,"Amid Spotty Aid, Groups Try Hiring Haitians For Cash",All Things Considered,0.9972271040992836
+lda,4,2,109049_L000,"As Clock Ticks, Lawmakers Revisit Bush Tax Cuts",Morning Edition,0.9981422167646952
+lda,4,2,106346_L000,Obama To Reveal Deficit-Cutting Plan,Morning Edition,0.9977974070683147
+lda,4,3,7738_L003,Lessons For Afghanistan War From 'Little America',Talk of the Nation,0.9981024110733338
+lda,4,3,121389_L000,"Afghan Troops Earn Kudos, But Questions Remain",All Things Considered,0.9974709247917847
+lda,6,0,56827_L010,"BP Says Spill End Is In Sight, Critics Doubt It",Talk of the Nation,0.9940498458498356
+lda,6,0,31872_L005,NASA Probes Set To Orbit The Moon Over New Year's,Talk of the Nation,0.9938258374467692
+lda,6,1,56262_L018,Volatile Housing Market Baffles Homeowners,Talk of the Nation,0.994793576366626
+lda,6,1,8237_L005,Making Summer Jobs Work For Teens,Talk of the Nation,0.9946385929393751
+lda,6,2,99437_L000,Opening Lines Set For A Deal To Avoid Fiscal Cliff,Morning Edition,0.99746183407577
+lda,6,2,109916_L000,G-20 Leaders Promise To Trim Deficits,Morning Edition,0.9974366818079784
+lda,6,3,50773_L017,Preparing For A Candidates' Debate,Talk of the Nation,0.9942021116103258
+lda,6,3,34357_L015,"GOP Hopefuls Try Balancing Electability, Ideology",Talk of the Nation,0.9940673267848161
+lda,6,4,102351_L000,How To Relieve Pain From Sinus Infections,Morning Edition,0.9962022582787212
+lda,6,4,4706_L002,K'Naan On Cheapening His Music For The Money,Talk of the Nation,0.9948069711383228
+lda,6,5,7738_L003,Lessons For Afghanistan War From 'Little America',Talk of the Nation,0.9979945032767323
+lda,6,5,101834_L000,Taliban Claims Responsibility For Afghan Attacks,Morning Edition,0.9956776154074534
+lda,8,0,31871_L003,Year in Review: Science Stories of 2011,Talk of the Nation,0.9914932328490539
+lda,8,0,34110_L003,"Newly Discovered Star Shouldn't Exist, Says Theory",Talk of the Nation,0.9910626254240633
+lda,8,1,56262_L018,Volatile Housing Market Baffles Homeowners,Talk of the Nation,0.9945901354824138
+lda,8,1,32372_L011,What Strong Holiday Retail Means For US Economy,Talk of the Nation,0.9899266429756293
+lda,8,2,106346_L000,Obama To Reveal Deficit-Cutting Plan,Morning Edition,0.997538922757694
+lda,8,2,114667_L000,What's The State Of Play In The Debt Ceiling Talks?,All Things Considered,0.9972521099440732
+lda,8,3,6398_L003,"The Attack In Libya, How The U.S. Should Respond",Talk of the Nation,0.9922485577550141
+lda,8,3,106876_L001,Anti-Gadhafi Forces Prepare To Take Tripoli,Morning Edition,0.9904750953184713
+lda,8,4,112792_L000,"In Glorious Black And White, An 'Artist' Falls Silent",All Things Considered,0.9966420899623176
+lda,8,4,52031_L004,"Collins Values Approachable Poetry, Not Pretension",Talk of the Nation,0.992311802398208
+lda,8,5,31871_L001,Year in Review: Science Stories of 2011,Talk of the Nation,0.9796387475345393
+lda,8,5,59632_L015,"Jane Goodall Works To Help Humans, Too",Talk of the Nation,0.9786260527982726
+lda,8,6,50866_L010,Kissinger: U.S.-China Ties Hold Promise And Peril,Talk of the Nation,0.9947204720143541
+lda,8,6,5317_L003,"In China, A Transition Of Power Begins",Talk of the Nation,0.9915732853439315
+lda,8,7,60222_L028,"Plea Bargains: Necessary Tool, Or Cop-Out?",Talk of the Nation,0.9970690377077496
+lda,8,7,111288_L000,Study: Kids' Bad Behavior May Predict Adult Pain,Morning Edition,0.9947844987739769
+lda,10,0,33194_L018,Reinventing Fire: Getting Beyond Fossil Fuels,Talk of the Nation,0.9899977756376402
+lda,10,0,32384_L001,"A Tale Of Two Addicts: Freud, Halsted And Cocaine",Talk of the Nation,0.9884592974335346
+lda,10,1,99459_L000,"GOP May Have Edge In Colorado's Early Voting
+                                    <b class=""program-segment__organization"">KUNC</b>",Morning Edition,0.9956086172286744
+lda,10,1,60220_L022,Republicans Hope For Gains In 2010,Talk of the Nation,0.9948557523433303
+lda,10,2,106346_L000,Obama To Reveal Deficit-Cutting Plan,Morning Edition,0.9974713477817354
+lda,10,2,98823_L000,The Fiscal Cliff: A Love Story,Morning Edition,0.997177990272659
+lda,10,3,58665_L004,The Things Civilians Don't Understand About War,Talk of the Nation,0.983014391126313
+lda,10,3,56950_L020,Military Spouses Fight Cultural Battles From Home,Talk of the Nation,0.9808465475354413
+lda,10,4,112792_L000,"In Glorious Black And White, An 'Artist' Falls Silent",All Things Considered,0.9965507172389566
+lda,10,4,52031_L004,"Collins Values Approachable Poetry, Not Pretension",Talk of the Nation,0.9921033181821692
+lda,10,5,31871_L041,Year in Review: Science Stories of 2011,Talk of the Nation,0.9849970872475904
+lda,10,5,56353_L019,Teacher Performance Data Stirs Evaluation Debate,Talk of the Nation,0.9836334839912115
+lda,10,6,53237_L005,"In Digital Age, 'Future Of Power' Must Be Smart",Talk of the Nation,0.9896529883918098
+lda,10,6,118267_L000,"Nobel Economic Recipe: Help States, Add Stimulus",All Things Considered,0.9879971474917815
+lda,10,7,34988_L001,Antiretrovirals Hold Promise For HIV Prevention,Talk of the Nation,0.9932817660313018
+lda,10,7,55756_L004,Understanding The Latest Health Care Changes,Talk of the Nation,0.9924360199982178
+lda,10,8,109802_L000,"With Problems Egypt, Will Morsi Play Role In Region",All Things Considered,0.997151082847841
+lda,10,8,32497_L008,Donilon Says Iran Nukes Program Is 'Undeniable',Talk of the Nation,0.9916647006559917
+lda,10,9,32051_L012,"Exploring The Science Of Flying, From Your Window Seat",Talk of the Nation,0.9937479466616611
+lda,10,9,56827_L010,"BP Says Spill End Is In Sight, Critics Doubt It",Talk of the Nation,0.9936158221858985
+lda,12,0,32384_L001,"A Tale Of Two Addicts: Freud, Halsted And Cocaine",Talk of the Nation,0.9882475138559816
+lda,12,0,34852_L002,"A Tale Of Two Addicts: Freud, Halsted And Cocaine",Talk of the Nation,0.9882475138559816
+lda,12,1,60220_L022,Republicans Hope For Gains In 2010,Talk of the Nation,0.9947616919760232
+lda,12,1,5321_L018,Women And Latinos Propelled Obama To Victory,Talk of the Nation,0.9932596180826677
+lda,12,2,58810_L005,Results Of Simulated Israeli Strike On Iran,Talk of the Nation,0.990247925539221
+lda,12,2,20138_L004,Weighing A Policy Of Containment For Iran,Talk of the Nation,0.9872681531191105
+lda,12,3,56950_L020,Military Spouses Fight Cultural Battles From Home,Talk of the Nation,0.9804958977697781
+lda,12,3,51108_L013,Remembering The Fallen: Memorial Day Traditions,Talk of the Nation,0.9713532710666003
+lda,12,4,53752_L000,Don't Cork That Champagne,Talk of the Nation,0.9973117400459459
+lda,12,4,59214_L004,Celebrating The 'Other' Oscars,Talk of the Nation,0.9885413507852939
+lda,12,5,54831_L017,Putting Performance Reviews On Probation,Talk of the Nation,0.9854492390786355
+lda,12,5,31871_L041,Year in Review: Science Stories of 2011,Talk of the Nation,0.9847218476999416
+lda,12,6,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.986714654260906
+lda,12,6,8648_L004,"'Stop And Frisk' Works, But It's Problematic",Talk of the Nation,0.9770822882397492
+lda,12,7,50856_L014,Gene Mutations Offer Clues On The Autistic Brain,Talk of the Nation,0.9908330619456633
+lda,12,7,54210_L001,Entrapment Defense Hasn't Worked In Terror Cases,Talk of the Nation,0.9898144052382841
+lda,12,8,50861_L008,Unrest Continues To Roil Syria,Talk of the Nation,0.9909238317129189
+lda,12,8,50760_L002,The Price Of Doing Nothing In Syria,Talk of the Nation,0.9894631679326975
+lda,12,9,56827_L010,"BP Says Spill End Is In Sight, Critics Doubt It",Talk of the Nation,0.9934986072405766
+lda,12,9,8040_L005,What Happens When Two Galaxies Collide?,Talk of the Nation,0.9920285807077035
+lda,12,10,108786_L000,Remedy For Foreclosures Has Economists Divided,Morning Edition,0.9971793625572735
+lda,12,10,98823_L000,The Fiscal Cliff: A Love Story,Morning Edition,0.9971263109668096
+lda,12,11,51219_L001,It Takes Guts To Be 'The World's Greatest Stuntman',Talk of the Nation,0.9927818604065314
+lda,12,11,51806_L014,"Online, Film Spoilers Nearly Impossible To Avoid",Talk of the Nation,0.9915121020416049
+lda,15,0,121701_L001,Dunes On Mars: How Sand Shifts Without Wind,All Things Considered,0.9880341726620572
+lda,15,0,32384_L001,"A Tale Of Two Addicts: Freud, Halsted And Cocaine",Talk of the Nation,0.9880341659529579
+lda,15,1,118982_L011,The Redistricting Bump Goes To November's Winners,All Things Considered,0.9877192717681007
+lda,15,1,55230_L033,The Political Junkie Hits The Buckeye State,Talk of the Nation,0.9875555266345386
+lda,15,2,8233_L004,"The Day Buddy Guy 'Left Home,' Bound For The Blues",Talk of the Nation,0.984946212980522
+lda,15,2,6580_L004,"The Day Buddy Guy 'Left Home,' Bound For The Blues",Talk of the Nation,0.984946212980522
+lda,15,3,34722_L015,Little Harmony In The Debt Deal Dance,Talk of the Nation,0.983908021620598
+lda,15,3,50864_L006,A Politician's Guide To Avoiding Personal Scandal,Talk of the Nation,0.9760683277406064
+lda,15,4,53752_L000,Don't Cork That Champagne,Talk of the Nation,0.9972629452601
+lda,15,4,111671_L002,'Plotto': An Algebra Book For Fiction Writing,All Things Considered,0.9854166257781957
+lda,15,5,31871_L041,Year in Review: Science Stories of 2011,Talk of the Nation,0.9844444140030699
+lda,15,5,7847_L017,What Your Brain Looks Like When You Lose Self-Control,Talk of the Nation,0.9820512602610404
+lda,15,6,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.9864734051175773
+lda,15,6,7569_L042,Political Junkie Roundup: Money And The NAACP,Talk of the Nation,0.9777777347564273
+lda,15,7,34988_L001,Antiretrovirals Hold Promise For HIV Prevention,Talk of the Nation,0.9930348094666822
+lda,15,7,55756_L004,Understanding The Latest Health Care Changes,Talk of the Nation,0.9921568445918711
+lda,15,8,104679_L004,Songs Of The Summer: How To Win The Season,Morning Edition,0.9688888050778446
+lda,15,8,60068_L015,"The Story In Haiti, Told By Haitians In The U.S.",Talk of the Nation,0.9666666227575164
+lda,15,9,8040_L005,What Happens When Two Galaxies Collide?,Talk of the Nation,0.9918840419348224
+lda,15,9,112953_L015,Arson Forensics Sets Old Fire Myths Ablaze,All Things Considered,0.9856409893957433
+lda,15,10,4314_L011,President Obama Speaks On The 'Fiscal Cliff',Talk of the Nation,0.9927648442255146
+lda,15,10,33850_L012,"The Details, And Politics, Of Obama's Deficit Plan",Talk of the Nation,0.9914372799665591
+lda,15,11,51219_L001,It Takes Guts To Be 'The World's Greatest Stuntman',Talk of the Nation,0.9926508993799881
+lda,15,11,58672_L031,"After 18, Foster Kids Face Tough Road Ahead",Talk of the Nation,0.9846994273495148
+lda,15,12,59144_L001,Recession Continues To Challenge News Industry,Talk of the Nation,0.9925925778763884
+lda,15,12,32947_L002,Cardinals' Manager La Russa Goes Out On Top,Talk of the Nation,0.9886178708647476
+lda,15,13,50866_L014,Kissinger: U.S.-China Ties Hold Promise And Peril,Talk of the Nation,0.9948717856704575
+lda,15,13,50760_L010,The Price Of Doing Nothing In Syria,Talk of the Nation,0.9921568451852422
+lda,15,14,6566_L022,New Standards May Change How Cars Are Made,Talk of the Nation,0.9927648279571812
+lda,15,14,5575_L008,Winter Weather Predictions,Talk of the Nation,0.9911110938808013
+lda,20,0,59375_L010,Op-Ed: Best Picture Category A 'Panderocracy',Talk of the Nation,0.9885542165948128
+lda,20,0,34852_L002,"A Tale Of Two Addicts: Freud, Halsted And Cocaine",Talk of the Nation,0.9878205126592116
+lda,20,1,20729_L017,The Next Step For California's Gay Marriage Ban,Talk of the Nation,0.9851562497520966
+lda,20,1,4738_L000,Washington Legalizes Pot: What's Changed?,Talk of the Nation,0.9844262292489779
+lda,20,2,8490_L003,Networks Must Adapt To Decline In TV Viewers,Talk of the Nation,0.9779069762352891
+lda,20,2,54844_L025,Sophie Crumb And Her Evolution Into A 'Crazy Artist',Talk of the Nation,0.9768292677599517
+lda,20,3,19354_L004,"Wreck Explorer: Titanic's Captivating Heroes, Villains",Talk of the Nation,0.9568181812920884
+lda,20,3,54962_L003,Slip Into The Secret Life of Eels,Talk of the Nation,0.9453034550028094
+lda,20,4,8656_L010,Why Race Could Color The Vote Against Obama,Talk of the Nation,0.9916666665223098
+lda,20,4,6961_L001,Catching Up With Tom Swift a Century Later,Talk of the Nation,0.9797872337803739
+lda,20,5,50988_L001,"Novelist, Doctor Chris Adrian On 'The Great Night'",Talk of the Nation,0.9788888886781858
+lda,20,5,31871_L001,Year in Review: Science Stories of 2011,Talk of the Nation,0.9779069766000383
+lda,20,6,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.9862318838805813
+lda,20,6,56701_L018,Foreclosures Can Be Chaotic For Children,Talk of the Nation,0.9860294115334926
+lda,20,7,50856_L014,Gene Mutations Offer Clues On The Autistic Brain,Talk of the Nation,0.9904999998305667
+lda,20,7,54210_L001,Entrapment Defense Hasn't Worked In Terror Cases,Talk of the Nation,0.9894444442568125
+lda,20,8,6580_L006,"The Day Buddy Guy 'Left Home,' Bound For The Blues",Talk of the Nation,0.9853846151525741
+lda,20,8,8233_L006,"The Day Buddy Guy 'Left Home,' Bound For The Blues",Talk of the Nation,0.9853846151525741
+lda,20,9,8040_L005,What Happens When Two Galaxies Collide?,Talk of the Nation,0.9917391303337617
+lda,20,9,4454_L002,The 'Power' To Trade Naughty Habits For Nice Ones,Talk of the Nation,0.9866197181198276
+lda,20,10,33850_L005,"The Details, And Politics, Of Obama's Deficit Plan",Talk of the Nation,0.9925781248670741
+lda,20,10,6101_L019,"U.S. Pensions In Crisis, But Not In Rhode Island",Talk of the Nation,0.9879746833111481
+lda,20,11,51219_L009,It Takes Guts To Be 'The World's Greatest Stuntman',Talk of the Nation,0.9907766988818789
+lda,20,11,8233_L024,"The Day Buddy Guy 'Left Home,' Bound For The Blues",Talk of the Nation,0.9809999996554856
+lda,20,12,59144_L001,Recession Continues To Challenge News Industry,Talk of the Nation,0.9924603173121324
+lda,20,12,119561_L001,Labor Issues On Roster For Upcoming NFL Season,All Things Considered,0.9864285712248625
+lda,20,13,50866_L014,Kissinger: U.S.-China Ties Hold Promise And Peril,Talk of the Nation,0.9947802196856721
+lda,20,13,50760_L010,The Price Of Doing Nothing In Syria,Talk of the Nation,0.9920168065875864
+lda,20,14,55931_L015,"To Spur Innovation, Offer Millions In Cash Prizes",Talk of the Nation,0.9866197181102048
+lda,20,14,56273_L012,Is Organically Produced Food More Nutritious?,Talk of the Nation,0.9813725485442929
+lda,20,15,54848_L004,"With 2010 Behind Us, A Look Ahead To 2012",Talk of the Nation,0.990206185216213
+lda,20,15,113066_L003,Democrats Emboldened By Tuesday Elections,All Things Considered,0.9886904760391194
+lda,20,16,50773_L001,Preparing For A Candidates' Debate,Talk of the Nation,0.9910377356979595
+lda,20,16,31344_L001,GOP Candidates Gear Up Sunshine State Campaigns,Talk of the Nation,0.9898936169188792
+lda,20,17,7844_L004,More To The Universe Than Meets The Eye,Talk of the Nation,0.9749999995974129
+lda,20,17,56281_L003,Keeping Trapped Chilean Miners Sane,Talk of the Nation,0.9586956514465272
+lda,20,18,32372_L009,What Strong Holiday Retail Means For US Economy,Talk of the Nation,0.9878205126624964
+lda,20,18,54208_L009,Searching For Science In A Glass of Beer,Talk of the Nation,0.9868055553486402
+lda,20,19,55922_L012,Providing Disaster Relief An Ongoing Challenge,Talk of the Nation,0.9890804594638963
+lda,20,19,6417_L011,Tracking Viruses From Animals To People,Talk of the Nation,0.9858208952983777
+nmf,4,0,52864_L002,Sectarian Differences Underpin Bahrain Protests,Talk of the Nation,1.0
+nmf,4,0,109679_L001,Clinton Discusses Security On Pakistan Visit,Morning Edition,1.0
+nmf,4,1,100490_L001,"Even In Florida Swing County, Minds Seem Made Up",Morning Edition,1.0
+nmf,4,1,99574_L003,America's Facebook Generation Is Reading Strong,Morning Edition,1.0
+nmf,4,2,100767_L000,Nov. Election: How Much Does Fundraising Matter?,Morning Edition,1.0
+nmf,4,2,58543_L005,Obama Calls For Review Of Ariz. Immigration Bill,Talk of the Nation,1.0
+nmf,4,3,53105_L001,William H. Macy's 'Shameless' New Role,Talk of the Nation,1.0
+nmf,4,3,5323_L004,"If You Voted Election Day, Tell Us What You Saw",Talk of the Nation,1.0
+nmf,6,0,59209_L002,Changing Behaviors To Save Energy,Talk of the Nation,1.0
+nmf,6,0,59196_L009,Value Of Diversity Training Tough To Measure,Talk of the Nation,1.0
+nmf,6,1,19616_L006,Bariatric Surgery: The Risks And Benefits,Talk of the Nation,1.0
+nmf,6,1,4738_L014,Washington Legalizes Pot: What's Changed?,Talk of the Nation,1.0
+nmf,6,2,56546_L004,Remembering Sen. Stevens And Rep. Rostenkowski,Talk of the Nation,1.0
+nmf,6,2,56367_L039,Is There A Sarah Palin Effect?,Talk of the Nation,1.0
+nmf,6,3,31203_L006,A Look Ahead To The Maine And Nevada Caucuses,Talk of the Nation,1.0
+nmf,6,3,19184_L031,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,1.0
+nmf,6,4,111478_L000,Quake-Ravaged Haiti Struggles To Revive Schools,Morning Edition,1.0
+nmf,6,4,6409_L002,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,1.0
+nmf,6,5,112784_L001,"Week In News: Pakistan Rift, Egypt Protests, GOP Debate",All Things Considered,1.0
+nmf,6,5,102729_L003,Concern Grows Over Possible Israeli Strike On Iran,Morning Edition,1.0
+nmf,8,0,56817_L014,How Scientists Can Police Themselves,Talk of the Nation,1.0
+nmf,8,0,60068_L015,"The Story In Haiti, Told By Haitians In The U.S.",Talk of the Nation,1.0
+nmf,8,1,57777_L025,'Legends Of Flight': Aviation's Hits And Misses,Talk of the Nation,1.0
+nmf,8,1,19616_L036,Bariatric Surgery: The Risks And Benefits,Talk of the Nation,1.0
+nmf,8,2,56546_L004,Remembering Sen. Stevens And Rep. Rostenkowski,Talk of the Nation,1.0
+nmf,8,2,7322_L021,The Tea Party's Texas Strategy For 2012,Talk of the Nation,1.0
+nmf,8,3,33980_L026,Tea Party Prepares For Televised GOP Debate,Talk of the Nation,0.999677667757143
+nmf,8,3,32035_L005,The Politics Of The Keystone XL Pipeline Debate,Talk of the Nation,0.9966835451795215
+nmf,8,4,56358_L015,"Regulators Give Green Light To Solar, Wind",Talk of the Nation,1.0
+nmf,8,4,106629_L000,Japan's Central Bank Injects Record Cash Infusion,Morning Edition,1.0
+nmf,8,5,113595_L011,Finding New Steps For U.S.-Pakistan Relations,All Things Considered,1.0
+nmf,8,5,50760_L010,The Price Of Doing Nothing In Syria,Talk of the Nation,1.0
+nmf,8,6,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,1.0
+nmf,8,6,57777_L020,'Legends Of Flight': Aviation's Hits And Misses,Talk of the Nation,1.0
+nmf,8,7,7582_L025,"At Long Last, The Higgs Particle... Maybe",Talk of the Nation,1.0
+nmf,8,7,35114_L012,"The Story Of Texas Longhorns, As Told By Their DNA",Talk of the Nation,1.0
+nmf,10,0,20729_L004,The Next Step For California's Gay Marriage Ban,Talk of the Nation,1.0
+nmf,10,0,7331_L004,What Previous Massacres Teach Us About Aurora,Talk of the Nation,1.0
+nmf,10,1,19827_L010,'Hitler': From The Murderous To The Mundane,Talk of the Nation,1.0
+nmf,10,1,104565_L000,Behind The War On Terror's Dark Curtain,Morning Edition,1.0
+nmf,10,2,19184_L007,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,1.0
+nmf,10,2,108333_L002,Republicans Renew Calls To Repeal Health Care Law,Morning Edition,1.0
+nmf,10,3,33980_L026,Tea Party Prepares For Televised GOP Debate,Talk of the Nation,0.9970379875973389
+nmf,10,3,6094_L012,Crunch Time For The Presidential Campaigns,Talk of the Nation,0.9788840869745365
+nmf,10,4,114822_L004,What The 'New Normal' Means For Americans,All Things Considered,1.0
+nmf,10,4,6101_L010,"U.S. Pensions In Crisis, But Not In Rhode Island",Talk of the Nation,1.0
+nmf,10,5,20138_L002,Weighing A Policy Of Containment For Iran,Talk of the Nation,1.0
+nmf,10,5,102729_L002,Concern Grows Over Possible Israeli Strike On Iran,Morning Edition,1.0
+nmf,10,6,7952_L005,"Bacterial Armor Imaged, Down To The Details",Talk of the Nation,1.0
+nmf,10,6,52298_L008,Japan Earthquake May Have Shifted Earth's Axis,Talk of the Nation,1.0
+nmf,10,7,55225_L012,Sorting Through Mammogram Confusion,Talk of the Nation,1.0
+nmf,10,7,110317_L005,Vanessa Perez: A Rising Star From Venezuela,All Things Considered,1.0
+nmf,10,8,56817_L014,How Scientists Can Police Themselves,Talk of the Nation,1.0
+nmf,10,8,60068_L015,"The Story In Haiti, Told By Haitians In The U.S.",Talk of the Nation,1.0
+nmf,10,9,56353_L027,Teacher Performance Data Stirs Evaluation Debate,Talk of the Nation,1.0
+nmf,10,9,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,1.0
+nmf,12,0,54622_L004,Karzai's Criticism Strains Relationship With U.S.,Talk of the Nation,1.0
+nmf,12,0,113595_L011,Finding New Steps For U.S.-Pakistan Relations,All Things Considered,1.0
+nmf,12,1,19827_L010,'Hitler': From The Murderous To The Mundane,Talk of the Nation,1.0
+nmf,12,1,104565_L000,Behind The War On Terror's Dark Curtain,Morning Edition,0.9889120577785934
+nmf,12,2,108333_L002,Republicans Renew Calls To Repeal Health Care Law,Morning Edition,1.0
+nmf,12,2,19184_L007,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,1.0
+nmf,12,3,19184_L004,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,0.9750471185227102
+nmf,12,3,31344_L008,GOP Candidates Gear Up Sunshine State Campaigns,Talk of the Nation,0.973922458507377
+nmf,12,4,114822_L001,What The 'New Normal' Means For Americans,All Things Considered,1.0
+nmf,12,4,6101_L010,"U.S. Pensions In Crisis, But Not In Rhode Island",Talk of the Nation,1.0
+nmf,12,5,56716_L017,What's Your Summertime Stay-Cool Strategy?,Talk of the Nation,1.0
+nmf,12,5,7952_L004,"Bacterial Armor Imaged, Down To The Details",Talk of the Nation,1.0
+nmf,12,6,34110_L008,"Newly Discovered Star Shouldn't Exist, Says Theory",Talk of the Nation,0.967515540689561
+nmf,12,6,19839_L021,"Alan Alda Asks Scientists ""What Is A Flame?""",Talk of the Nation,0.9554573469390519
+nmf,12,7,55225_L012,Sorting Through Mammogram Confusion,Talk of the Nation,1.0
+nmf,12,7,52192_L039,Two Scientists Walk Into A Bar,Talk of the Nation,1.0
+nmf,12,8,56817_L014,How Scientists Can Police Themselves,Talk of the Nation,1.0
+nmf,12,8,60068_L015,"The Story In Haiti, Told By Haitians In The U.S.",Talk of the Nation,1.0
+nmf,12,9,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.9950967943459602
+nmf,12,9,56353_L027,Teacher Performance Data Stirs Evaluation Debate,Talk of the Nation,0.9485747175446673
+nmf,12,10,34722_L000,Little Harmony In The Debt Deal Dance,Talk of the Nation,1.0
+nmf,12,10,57276_L000,Immigration Lawsuit Sends Candidates Scrambling,Talk of the Nation,1.0
+nmf,12,11,52185_L007,Airlines: The Industry We Love To Hate,Talk of the Nation,1.0
+nmf,12,11,58615_L009,"Lost iPhone The Real Deal, Gawker Founder Says",Talk of the Nation,1.0
+nmf,15,0,54622_L004,Karzai's Criticism Strains Relationship With U.S.,Talk of the Nation,1.0
+nmf,15,0,102729_L002,Concern Grows Over Possible Israeli Strike On Iran,Morning Edition,1.0
+nmf,15,1,19827_L010,'Hitler': From The Murderous To The Mundane,Talk of the Nation,1.0
+nmf,15,1,34348_L014,Weaving 'Charlotte's Web',Talk of the Nation,0.9443701619673709
+nmf,15,2,34722_L025,Little Harmony In The Debt Deal Dance,Talk of the Nation,0.9617197594154324
+nmf,15,2,56445_L000,More Americans Question President's Religion,Talk of the Nation,0.8958571419953387
+nmf,15,3,31344_L008,GOP Candidates Gear Up Sunshine State Campaigns,Talk of the Nation,0.9633578583173867
+nmf,15,3,6094_L012,Crunch Time For The Presidential Campaigns,Talk of the Nation,0.9631208987204829
+nmf,15,4,114822_L005,What The 'New Normal' Means For Americans,All Things Considered,0.973833930774044
+nmf,15,4,58323_L004,What Went Wrong With The Greek Economy,Talk of the Nation,0.9407423932555178
+nmf,15,5,107996_L005,New York Still Pumping Water Out Of Subway System,All Things Considered,1.0
+nmf,15,5,34583_L006,Scientists Spot Signs of Salty Water on Mars,Talk of the Nation,1.0
+nmf,15,6,7582_L003,"At Long Last, The Higgs Particle... Maybe",Talk of the Nation,1.0
+nmf,15,6,34114_L002,Is It Time To Leave The Space Station?,Talk of the Nation,0.9922458037516864
+nmf,15,7,55225_L012,Sorting Through Mammogram Confusion,Talk of the Nation,1.0
+nmf,15,7,6950_L017,The Anatomy Of A Hate Group,Talk of the Nation,1.0
+nmf,15,8,56817_L014,How Scientists Can Police Themselves,Talk of the Nation,0.9928437389337484
+nmf,15,8,33280_L006,Evangelical Christians Form Parallel Structure,Talk of the Nation,0.9836976614200135
+nmf,15,9,4699_L014,A Sitar Player On The Unique Instrument Shankar Made Famous,Talk of the Nation,1.0
+nmf,15,9,118183_L003,Why Club DJs Love 'Barbra Streisand',All Things Considered,0.9796535970400496
+nmf,15,10,57276_L011,Immigration Lawsuit Sends Candidates Scrambling,Talk of the Nation,0.9895350090197211
+nmf,15,10,35318_L015,McCain And Kerry Present Libya Resolution,Talk of the Nation,0.9757382727225317
+nmf,15,11,58315_L004,Modesty And Faith Connected In Many Religions,Talk of the Nation,1.0
+nmf,15,11,20729_L004,The Next Step For California's Gay Marriage Ban,Talk of the Nation,0.9900743149852721
+nmf,15,12,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.9928613626895185
+nmf,15,12,56353_L027,Teacher Performance Data Stirs Evaluation Debate,Talk of the Nation,0.9687025580961072
+nmf,15,13,19184_L007,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,1.0
+nmf,15,13,7322_L021,The Tea Party's Texas Strategy For 2012,Talk of the Nation,0.9768943726111415
+nmf,15,14,5688_L016,Going Online To Outsource Your Chores,Talk of the Nation,0.9113861909976873
+nmf,15,14,8648_L002,"'Stop And Frisk' Works, But It's Problematic",Talk of the Nation,0.9112550246396599
+nmf,20,0,51476_L017,Pat Conroy Marks 75 Years Of 'Gone With The Wind',Talk of the Nation,0.9716996207059536
+nmf,20,0,19839_L021,"Alan Alda Asks Scientists ""What Is A Flame?""",Talk of the Nation,0.9607799137631723
+nmf,20,1,107472_L006,Walking Through Life As 'The Pastor',All Things Considered,0.9648738856525755
+nmf,20,1,99296_L003,Bradley Cooper On Getting Back To His Roots,Morning Edition,0.9574875243791037
+nmf,20,2,34722_L025,Little Harmony In The Debt Deal Dance,Talk of the Nation,0.9331511993650949
+nmf,20,2,56445_L000,More Americans Question President's Religion,Talk of the Nation,0.8447175433881207
+nmf,20,3,19184_L004,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,0.9652461185013118
+nmf,20,3,53572_L013,President Obama Pauses To Focus On Tucson,Talk of the Nation,0.9502901977108611
+nmf,20,4,111301_L002,The Rutgers Verdict And The Future Of Hate Crimes,All Things Considered,0.9638193940933488
+nmf,20,4,35119_L001,Affect Or Effect? 'Grammar Girl' Is Here To Help,Talk of the Nation,0.9313945341944059
+nmf,20,5,54965_L011,The Mysterious Life Of The Cholera Bacterium,Talk of the Nation,1.0
+nmf,20,5,34583_L006,Scientists Spot Signs of Salty Water on Mars,Talk of the Nation,1.0
+nmf,20,6,7582_L003,"At Long Last, The Higgs Particle... Maybe",Talk of the Nation,1.0
+nmf,20,6,7844_L008,More To The Universe Than Meets The Eye,Talk of the Nation,0.9838806918984895
+nmf,20,7,110317_L005,Vanessa Perez: A Rising Star From Venezuela,All Things Considered,0.9388948100284511
+nmf,20,7,54365_L016,WikiLeaks Cables Reveal Candid Communications,Talk of the Nation,0.8596459508852892
+nmf,20,8,56817_L014,How Scientists Can Police Themselves,Talk of the Nation,0.9674161438477976
+nmf,20,8,60068_L015,"The Story In Haiti, Told By Haitians In The U.S.",Talk of the Nation,0.9601473850741263
+nmf,20,9,4699_L014,A Sitar Player On The Unique Instrument Shankar Made Famous,Talk of the Nation,0.9971351458942433
+nmf,20,9,117195_L006,Super-Stretched Songs Produce Cosmic Results,All Things Considered,0.9679055876494146
+nmf,20,10,57276_L011,Immigration Lawsuit Sends Candidates Scrambling,Talk of the Nation,0.9601132247994023
+nmf,20,10,35318_L015,McCain And Kerry Present Libya Resolution,Talk of the Nation,0.9321286649375772
+nmf,20,11,58315_L004,Modesty And Faith Connected In Many Religions,Talk of the Nation,0.9771587109225812
+nmf,20,11,57091_L032,Cheating In College Is Widespread -- But Why?,Talk of the Nation,0.9415877615211801
+nmf,20,12,6409_L005,Corporal Punishment In Schools: Does It Work?,Talk of the Nation,0.9661752892856462
+nmf,20,12,6296_L007,What The Chicago Strike Taught Teachers Unions,Talk of the Nation,0.849323363923518
+nmf,20,13,19184_L007,"As Gingrich Fades, Eyes Turn To VP Picks",Talk of the Nation,1.0
+nmf,20,13,7322_L021,The Tea Party's Texas Strategy For 2012,Talk of the Nation,0.9618650624046589
+nmf,20,14,8648_L002,"'Stop And Frisk' Works, But It's Problematic",Talk of the Nation,0.8480350306481901
+nmf,20,14,5688_L016,Going Online To Outsource Your Chores,Talk of the Nation,0.8162052669152482
+nmf,20,15,114822_L003,What The 'New Normal' Means For Americans,All Things Considered,0.9537677390979973
+nmf,20,15,58323_L004,What Went Wrong With The Greek Economy,Talk of the Nation,0.9118551211689582
+nmf,20,16,19827_L010,'Hitler': From The Murderous To The Mundane,Talk of the Nation,0.9913686333785569
+nmf,20,16,34348_L014,Weaving 'Charlotte's Web',Talk of the Nation,0.8518436931065984
+nmf,20,17,102729_L002,Concern Grows Over Possible Israeli Strike On Iran,Morning Edition,0.9734049756288358
+nmf,20,17,20138_L002,Weighing A Policy Of Containment For Iran,Talk of the Nation,0.9602329261321878
+nmf,20,18,54622_L004,Karzai's Criticism Strains Relationship With U.S.,Talk of the Nation,0.9163421633903382
+nmf,20,18,58224_L008,Op-Ed: Obama Lacks A Clear Afghanistan Policy,Talk of the Nation,0.912300596803387
+nmf,20,19,101296_L001,Revolutionary Road Trip Travels Next To Libya,Morning Edition,0.9892965875017635
+nmf,20,19,35317_L009,Human Trafficking And The Terrible 'Price Of Sex',Talk of the Nation,0.9589337479525815

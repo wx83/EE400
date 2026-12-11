@@ -1,0 +1,52 @@
+id,program,title,gold,predicted,exact_match
+117743,All Things Considered,Team Wins Siemens Prize For Speech Analyzer,SCI_TECH,SCI_TECH,True
+118007,All Things Considered,U.S. Women Could Win Soccer World Cup -- If,CULTURE,BUSINESS,False
+119234,All Things Considered,Mexico's Drug War Spawns Wave Of Kidnappings,WORLD;SOCIETY,WORLD;BUSINESS,False
+120131,All Things Considered,Tackling America's Drug Addiction,POLITICS;HEALTH,HEALTH;ENVIRONMENT,False
+121577,All Things Considered,Health Summit Provides Obama A Leadership Test,POLITICS;HEALTH,POLITICS;BUSINESS,False
+115307,All Things Considered,Wildfires Continue To Burn In Arizona,SOCIETY;ENVIRONMENT,HEALTH;ENVIRONMENT,False
+115851,All Things Considered,Lost In Translation? TV's 'Raymond' Goes To Russia,CULTURE,OTHER,False
+116401,All Things Considered,Ivory  Coast's 'Young Patriots' Volunteer To  Fight,POLITICS;WORLD,WORLD,False
+116842,All Things Considered,Bahrain Defends Deadly Crackdown On Protests,WORLD,WORLD,True
+117114,All Things Considered,Week In Politics: Unrest In Egypt,POLITICS;WORLD,POLITICS;WORLD,True
+117422,All Things Considered,'Spider-Man' Actor Reflects On His Injury,HEALTH;CULTURE,SCI_TECH,False
+107987,All Things Considered,Hearing History In The Sounds Of 'Lincoln',CULTURE,OTHER,False
+108053,All Things Considered,'Midwest Firewall' Helps Secure Obama Victory,POLITICS;BUSINESS,POLITICS;BUSINESS,True
+108263,All Things Considered,How A Texas Postman Became An Hermès Designer,BUSINESS;CULTURE;SOCIETY,OTHER,False
+108449,All Things Considered,Cricket Star Imran Khan Leads Anti-Drone March  Into Volatile Pakistan Region,WORLD,WORLD,True
+108636,All Things Considered,A Punk-Rock Band On Tour In The Land Of The Arab Spring,WORLD;CULTURE,WORLD,False
+111992,All Things Considered,"Heading Into Final Fla. Swing., GOP Candidates Keep Courting Latino Voters",POLITICS,POLITICS,True
+109281,Morning Edition,Does Las Vegas Really Need Another Hotel-Casino?,BUSINESS,BUSINESS;HEALTH;ENVIRONMENT,False
+109289,Morning Edition,Experiencing Teen Drama Overload? Blame Biology,HEALTH;SOCIETY,OTHER,False
+109728,Morning Edition,"In Europe, Obstacles To A More Perfect Union",WORLD;BUSINESS,BUSINESS,False
+109992,Morning Edition,Vacationers Rethink Greece Amid Debt Crisis,WORLD;BUSINESS,BUSINESS,False
+110456,Morning Edition,Ark. Sen. Lincoln Faces Serious Primary Challenge,POLITICS,POLITICS,True
+111464,Morning Edition,Partner In Time: Retirement Funds You Can Age With,BUSINESS,BUSINESS,True
+112255,Morning Edition,Gridiron Fans Preoccupied With College Bowl Games,CULTURE,BUSINESS,False
+104459,Morning Edition,"The Fed's Latest Moves May Fall Flat, Experts Say",BUSINESS,BUSINESS,True
+106506,Morning Edition,Behind The Scenes: How Do You Get Into Amherst?,SOCIETY,OTHER,False
+107180,Morning Edition,A 'Hoppy' New Year For Hong  Kong Stocks?,BUSINESS,BUSINESS;HEALTH;ENVIRONMENT,False
+107395,Morning Edition,Investigators In Tucson Build Case Against Loughner,POLITICS;SOCIETY,WORLD,False
+100392,Morning Edition,Mars Rover Curiosity Keeps Busy On Red Planet,SCI_TECH,SCI_TECH,True
+101836,Morning Edition,Clemens Faces Trial (Again) Over Doping Testimony,POLITICS;CULTURE,POLITICS;WORLD,False
+102255,Morning Edition,"Rutgers Roommate Spying Trial Heads To Jury
+                                    <b class=""program-segment__organization"">WBGO</b>",POLITICS;SOCIETY,WORLD,False
+102549,Morning Edition,Russian Accuses Voice Of America Of Fake Interview,POLITICS;WORLD,WORLD,False
+98985,Morning Edition,Egypt Referendum Marred By Irregularities,WORLD,POLITICS;WORLD,False
+54212,Talk of the Nation,Bullied Kids Are Hurt Long After Harassment Ends,HEALTH;SOCIETY,OTHER,False
+54847,Talk of the Nation,Strategies For Working With The New Congress,POLITICS;BUSINESS,POLITICS,False
+56357,Talk of the Nation,What Now For Federally Funded Stem Cell Work?,POLITICS;HEALTH;SCI_TECH,POLITICS;HEALTH;ENVIRONMENT,False
+56443,Talk of the Nation,'The Passage' Teems With Viral Vampires,CULTURE,OTHER,False
+58034,Talk of the Nation,Ahoy: Meet The Navy's Humanoid Robot,SCI_TECH,SCI_TECH,True
+58051,Talk of the Nation,Ariz. Ban On Ethnic Studies Divides Educators,POLITICS;SOCIETY,WORLD,False
+58055,Talk of the Nation,Manmade Genome Controls A Cell,SCI_TECH,HEALTH;SCI_TECH;ENVIRONMENT,False
+58439,Talk of the Nation,"Flood Waters Claim Lives, Property In Tenn.",SOCIETY;ENVIRONMENT,HEALTH;ENVIRONMENT,False
+34846,Talk of the Nation,William Elliott Whitmore's 'Field Songs' Celebrate Farmers,CULTURE;SOCIETY,HEALTH;ENVIRONMENT,False
+35256,Talk of the Nation,How Humpbacks Hunt With Bubbles,SCI_TECH,HEALTH;SCI_TECH;ENVIRONMENT,False
+51686,Talk of the Nation,"Ice-T, From 'Cop Killer' To 'Law &amp; Order'",CULTURE;SOCIETY,OTHER,False
+20435,Talk of the Nation,'If A Tree Falls': The Earth Liberation Front's Rise,POLITICS;CULTURE;ENVIRONMENT,WORLD,False
+4623,Talk of the Nation,Is It Possible To Create A Mind?,SCI_TECH,SCI_TECH,True
+5019,Talk of the Nation,"What Changes, When Women Lead?",POLITICS;SOCIETY,POLITICS,False
+5689,Talk of the Nation,Cyberattacks Escalate Around The Globe,POLITICS;WORLD;SCI_TECH,WORLD;BUSINESS,False
+7577,Talk of the Nation,Bad Book Review Sparks Fictional Friendship,CULTURE;SOCIETY,OTHER,False
+8864,Talk of the Nation,'Debulked Woman': Ovarian Cancer's Grim Reality,HEALTH,HEALTH;ENVIRONMENT,False

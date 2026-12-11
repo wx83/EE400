@@ -1,0 +1,25 @@
+<section id="zsc" style="gap:28px">
+<h2>Zero-shot classification: codebook labels, no training</h2>
+<p class="road">PREPARE → EXPLORE → <b>CLASSIFY</b> → SYNTHESIZE</p>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:700px;gap:18px">
+<div class="card purple" style="padding:16px 22px"><h3>NLI · bart-large-mnli</h3><p class="small ink">Loop = premise; “This conversation is about {label}” = hypothesis. Label kept if any loop entails it ≥ 0.8.</p></div>
+<div class="card" style="padding:16px 22px"><h3>Latent embedding · MiniLM</h3><p class="small ink">Cosine between each loop and the codebook definition; the closest label wins. Nothing tuned.</p></div>
+</div>
+<div class="col grow" style="align-items:center">
+<img src="/_blob/c7ad7449ec102b8d9469c582db7ead13" alt="Bar chart of micro-F1 and macro-F1 on the 50 test transcripts: always-POLITICS baseline 0.26 and 0.06; LDA K=8 (v1) 0.47 and 0.39; NMF K=8 (v1) 0.56 and 0.37; zero-shot NLI 0.58 and 0.52; zero-shot embedding 0.65 and 0.60." style="width:780px;height:450px;object-fit:contain">
+</div>
+</div>
+<ul class="take"><li><span class="hl">Both zero-shot methods beat topic-to-category mapping</span>, mainly on macro-F1, because no category is left uncovered.</li><li>They err in opposite directions: embedding is precise but gives one label; NLI finds more labels but over-calls health.</li><li>The test set is 50 transcripts with LLM-generated labels, so these are <span class="hl">strong hints, not final results</span>.</li></ul>
+<div class="foot"><p class="src">Test = the 50 locked_v1 transcripts; LDA and NMF bars are the v1 document-level models</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Topic models discover topics, but the project also wants each transcript labelled with news categories. Zero-shot classification does that without any training: I give a pretrained model the eight codebook categories and let it decide. With natural language inference, every loop is a premise and each category a hypothesis; a transcript gets a category if any loop entails it strongly. With latent embeddings, I compare each loop to a short description of each category and pick the closest. On the same 50 test transcripts, both zero-shot methods beat the topic-model pipeline, especially on macro-F1, because they never miss a whole category. They make different mistakes: the embedding method is very precise but gives one label; NLI finds more labels but over-calls health and environment. These are small numbers against LLM reference labels, so I read them as a strong hint, not a final result.
+
+含义（中文）：
+- ZSC 不训练，直接用预训练模型加 codebook 的 8 个类别分类；它不“发现”topic，只把文档归到给定类别。
+- NLI：对每个类别各问一次，所以一篇可以多标签。整篇取所有 loops 的最大 entailment，≥ 0.8 给标签；“取最大值”和 0.8 都只在 100 篇 validation 上选。
+- Embedding：MiniLM 把 loop 和类别描述都变向量，算 cosine，按 loop 长度加权到整篇，最高的类别胜出。完全没调参数。
+- Macro-F1 提升最大的原因：LDA/NMF 映射在 K=8 时有类别没有对应 topic（NMF 没有 HEALTH、SCI_TECH、ENVIRONMENT；LDA 没有 CULTURE、SOCIETY），F1 = 0 拉低 macro。
+- Embedding precision 0.86、recall 0.52；NLI recall 0.70 但 HEALTH 预测 19 次（真实 7），ENVIRONMENT 16 次（真实 3）。
+- 谨慎：test 只有 50 篇；labels 是 Claude 生成的；这 50 篇在 v1 评估时已用过一次，但 ZSC 没有在它们上训练或调参。</aside>
+</section>

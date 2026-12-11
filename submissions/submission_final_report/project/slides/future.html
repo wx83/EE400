@@ -1,0 +1,23 @@
+<section id="future" style="gap:28px">
+<h2>Future work: fix what the results exposed</h2>
+<table class="tight">
+<tr class="hd orange"><th style="width:46%">Limitation found</th><th style="width:54%">Next step</th></tr>
+<tr><td>Cleaning v1 left call-in boilerplate in 14 of 30 audited records and deleted substantive text in 3</td><td>Cleaning v2 at sentence level: phone numbers, URLs, @handles, host and segment names, “Unidentified Man” labels</td></tr>
+<tr><td>Talk of the Nation supplies 77% of training loops, so every model is shaped by one program</td><td>Cap loops per transcript or weight programs before the final program comparison</td></tr>
+<tr><td>Test set is 50 transcripts, already used once; reference labels are LLM-generated</td><td>Draw a new untouched test set; have two people label a subset to measure agreement with the LLM labels (kappa)</td></tr>
+<tr><td>Topic readings and the accurate / inaccurate calls were drafted by Claude</td><td>Complete the human rating sheet for K-means, LDA, NMF and BERTopic topics</td></tr>
+<tr><td>BERTopic leaves 38% of loops as outliers; one topic is a rebroadcast</td><td>Reassign outliers with c-TF-IDF probabilities; remove near-duplicate transcripts before fitting</td></tr>
+<tr><td>Loop-level NMF (K = 12) and BERTopic were never tested on held-out transcripts</td><td>Map them to the codebook, test once on the new set, and combine zero-shot embedding (precision) with NLI (recall)</td></tr>
+</table>
+<p class="concl">Then rerun the whole pipeline once: clean v2 → rebalance → choose K again → one held-out test → program comparison.</p>
+<div class="foot"><p class="src">Open decisions are recorded in outputs/decision_log.md (D6, D7) and the Milestone 4 limitations</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+The results point to six fixes. Cleaning version two should remove call-in boilerplate at the sentence level instead of deleting whole turns. The Talk of the Nation imbalance needs a cap on loops per transcript or program weights before any program comparison. The test set should be drawn again, because the current fifty transcripts have been used, and a human-labelled subset would tell us how much to trust the LLM reference labels. The topic readings that decided accurate versus inaccurate should be rated by people. BERTopic’s outliers can be reassigned with topic probabilities, and near-duplicate rebroadcasts removed first. Finally, the loop-level NMF and BERTopic models should be mapped to the codebook and tested once, and the two zero-shot methods combined, embedding for precision and NLI for recall. Then the pipeline runs once more, end to end.
+
+含义（中文）：
+- 这些都是本项目实际暴露出来、有记录的问题（decision_log D6/D7、M4 limitations），不是泛泛的 future work。
+- Cleaning v2 → 必须配一个全新的 test set（locked_v2），因为 v1 的 50 篇已经被看过。
+- 人工标注一个子集后可以算 kappa，验证 LLM reference labels 可信到什么程度。
+- Human rating sheet：outputs/human_rating/rating_sheet.csv 现在还没填。
+- 组合 zero-shot：embedding precision 0.86 但只给一个标签，NLI recall 0.70 但过度预测；两者取长补短是自然的下一步。</aside>
+</section>

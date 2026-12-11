@@ -1,0 +1,25 @@
+<section id="explore1" style="gap:28px">
+<h2>Exploration I · K-means: a first map, and why NMF came next</h2>
+<p class="road">PREPARE → <b>EXPLORE</b> → CLASSIFY → SYNTHESIZE</p>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:1000px;gap:6px">
+<img src="/_blob/cc5066332c83b4bd8afddeee25791e68" alt="Bar chart of mean cosine silhouette for all 50 K-means clusters, sorted from highest to lowest and coloured by reading: blue coherent subjects, dashed grey format, orange generic talk, pink mixed. Highest: #16 Iran nuclear 0.42, #37 Science Friday 0.39, #34 Romney campaign 0.39. Lowest: #26 Thanks Neal 0.08, #11 Life stories 0.05, #42 actually 0.01. Dotted line: mean of all loops, 0.196." style="width:1000px;height:362px;object-fit:contain">
+<p class="small">Silhouette per cluster · blue = subject, dashed = format, orange = generic talk, pink = mixed</p>
+</div>
+<div class="col grow" style="gap:18px">
+<div class="row" style="gap:12px"><div class="card tile grow"><p class="num">50</p><p class="small ink">clusters</p></div><div class="card tile grow"><p class="num">30</p><p class="small ink">real subjects · 57% of loops</p></div><div class="card tile orange grow"><p class="num">20</p><p class="small ink">format, filler, mixed · 43%</p></div></div>
+<div class="qa"><p class="q">What the scores told us</p><p class="a">Named things score high (Iran 0.42); chatter scores zero (“actually” 0.01). Science Friday also 0.39: <span class="hl">the score rewards unique words, not meaning</span>.</p></div>
+<div class="qa"><p class="q">Why NMF next, not LSA?</p><p class="a">LSA axes mix signs; K-means gives one hard cluster. NMF factors <span class="hl">read as word lists, allow mixtures</span>, and score with NPMI like LDA and BERTopic.</p></div>
+</div>
+</div>
+<ul class="take"><li>K-means found the mess to clean: <span class="hl">format, filler and over-split subjects</span> had to go before topic modelling.</li><li><span class="hl">Its value was diagnostic</span>: it never became a classifier, but it set the cleaning rules and the K for the next models.</li></ul>
+<div class="foot"><p class="src">TF-IDF → LSA (50 dims) → K-means on 12,176 training loops · cluster readings drafted from top-10 terms and 3 nearest loops</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+The first model was K-means on a 50-dimensional LSA projection. I let the silhouette score choose k, and it chose 50. Reading each cluster, 30 of the 50 are real subjects: Iran’s nuclear programme, the Romney campaign, NASA, schools, music. The other 20 are show format, generic talk or mixtures, and they hold 43 percent of the loops. The chart shows what silhouette rewards: named subjects on the left score high, chatter on the right scores near zero, but a radio segment, Science Friday, scores as high as Iran because its words are just as unique. So the score measures word uniqueness, not meaning. K-means also cut politics into five clusters and the Middle East into six. That is why I moved to NMF rather than staying with LSA: non-negative factors read as word lists, a loop can belong to several topics, and I can score them with the same coherence measure as LDA and BERTopic.
+
+含义（中文）：
+- k = 50 由 silhouette 选出（0.196，整体偏低）。30 / 7 / 9 / 4 的划分是 Claude 根据 top terms 和最近 3 个 loop 起草、学生确认的，不是独立人工标注。
+- Silhouette 最好的都有专有名词；但 Science Friday 这个 format 栏目也得 0.39，说明分数高 ≠ 有意义的主题。最差的 #42 "actually" 有 53% 的 loop 更接近别的 cluster。
+- 为什么选 NMF 而不是 LSA（guideline 明确要求回答）：LSA 的成分有正有负，读不出 topic；K-means 每个 loop 只能属于一个 cluster；NMF 非负、可读、允许混合，而且能用 NPMI 和 LDA、BERTopic 放在同一把尺子上比。
+- 对下一步的影响：清掉 call-in / sign-off / 栏目名；把 actually、lot、things 加进 stopwords；K 取 8 左右。</aside>
+</section>

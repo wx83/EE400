@@ -1,0 +1,40 @@
+<section id="bertopic" style="gap:24px">
+<h2>Method 4 · BERTopic: 44 topics grouped by meaning</h2>
+<div class="row" style="gap:40px;align-items:flex-start">
+<div class="col" style="width:860px;gap:18px">
+<div class="row" style="gap:10px;align-items:center">
+<p class="chip">SBERT (MiniLM)</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip green">UMAP 5-d</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip orange">HDBSCAN</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip purple">c-TF-IDF</p>
+</div>
+<table class="tight">
+<tr class="hd blue"><th style="width:34%">Min cluster size</th><th style="width:20%;text-align:right">Topics</th><th style="width:22%;text-align:right">Outliers</th><th style="width:24%;text-align:right">Mean NPMI</th></tr>
+<tr><td>25</td><td style="text-align:right">116</td><td style="text-align:right">33%</td><td style="text-align:right">0.28</td></tr>
+<tr class="pick"><td>50 (used)</td><td style="text-align:right">44</td><td style="text-align:right">38%</td><td style="text-align:right">0.31</td></tr>
+<tr><td>100</td><td style="text-align:right">22</td><td style="text-align:right">43%</td><td style="text-align:right">0.26</td></tr>
+<tr><td>200</td><td style="text-align:right">3</td><td style="text-align:right">14%</td><td style="text-align:right">0.27</td></tr>
+</table>
+<div class="qa"><p class="q">How many topics?</p><p class="a">HDBSCAN decides. Min cluster size 50 gives 44 topics and the highest NPMI: 0.31, vs 0.26 for NMF and 0.14 for LDA.</p></div>
+<div class="qa"><p class="q">What is new?</p><p class="a">Each crisis gets its own topic (Syria, Libya, Egypt, Iran, Pakistan, Israel–Gaza; NPMI ≥ 0.51), and no call-in or intro topic forms.</p></div>
+</div>
+<div class="col grow" style="gap:6px;align-items:center">
+<img src="/_blob/2f71545a56f30d4af7f57514a9539792" alt="Grouped bar chart of eleven BERTopic topics by program. Pakistan, Egypt and the euro debt crisis are most common in Morning Edition; music (8.7%) and books are most common in All Things Considered; space and science, schools and film are most common in Talk of the Nation." style="width:740px;height:541px;object-fit:contain">
+<p class="small">Selected topics, NPMI in brackets</p>
+</div>
+</div>
+<p class="concl">Conclusion: the most coherent topics of any model and no format topic, at the cost of 38% of loops left as outliers.</p>
+<div class="foot"><p class="src">12,176 training loops · NPMI (−1 to 1): how much more often a topic’s top-10 words share a loop than chance; same score for LDA, NMF and BERTopic</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+BERTopic groups loops by meaning instead of word counts. Each loop becomes a sentence embedding, UMAP reduces it to five dimensions, HDBSCAN finds dense groups, and c-TF-IDF names each group. I never set the number of topics, only the smallest allowed cluster. At 50 loops I get 44 topics with the highest coherence of any model, 0.31. The topics are much finer: Syria, Libya, Egypt, Iran, Pakistan and Israel–Gaza each get their own topic. And unlike LDA and NMF, there is no call-in or introduction topic: format talk is attached to what it is about or left out as an outlier. The cost is that 38 percent of loops are outliers, and format loops are over-represented among them. The program pattern is the same as before: foreign crises in Morning Edition, music in All Things Considered, science in Talk of the Nation.
+
+含义（中文）：
+- SBERT (all-MiniLM-L6-v2) 把每个 loop 变成 384 维向量；UMAP 降到 5 维；HDBSCAN 按密度聚类，不需要给 K；c-TF-IDF 给每个 topic 选关键词。
+- 唯一调的参数是 min cluster size：25 → 116 个 topic，50 → 44，100 → 22，200 → 3。选 50 是因为 mean NPMI 最高（0.31）。
+- Outliers 38%：format loops 和泛泛对话更常被归为 outlier（约 43–45%），实质主题的 loops 约 34%。所以 BERTopic 没有单独的 format topic，但把近四成数据放在一边。
+- 一个 topic（Freud、cocaine）是同一期重播造成的重复内容，和之前发现的 near-duplicate 一致。
+- 节目差异与 LDA、NMF 一致：Pakistan 在 ME 3.0%、TOTN 0.3%；Music 在 ATC 8.7%；Space & science 在 TOTN 2.8%、ME 0.2%。</aside>
+</section>

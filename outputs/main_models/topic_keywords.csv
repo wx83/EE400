@@ -1,0 +1,17 @@
+model_key,topic,top_words,document_npmi
+lda_k8_seed0,0,"people, war, military, united, country, states, government, afghanistan, time, say",0.14711496310744593
+lda_k8_seed0,1,"people, lot, say, time, way, things, good, school, new, did",0.13804785819461113
+lda_k8_seed0,2,"science, things, little, actually, time, space, way, new, did, good",0.15480048262729457
+lda_k8_seed0,3,"says, law, case, news, people, new, israel, egypt, police, foreign",0.08052216390541991
+lda_k8_seed0,4,"money, says, year, percent, government, economy, people, jobs, tax, new",0.11320737311602094
+lda_k8_seed0,5,"people, time, did, years, said, say, day, lot, story, way",0.12851086097512837
+lda_k8_seed0,6,"president, people, party, republican, obama, state, romney, republicans, political, time",0.23074147380526774
+lda_k8_seed0,7,"people, new, lot, water, years, food, actually, year, says, good",0.08335789816558094
+nmf_k8_seed0,0,"romney, mitt, campaign, obama, gingrich, governor, president, iowa, presidential, candidate",0.45441467231967236
+nmf_k8_seed0,1,"republicans, president, republican, party, democrats, senate, obama, house, tax, congress",0.39489886519880024
+nmf_k8_seed0,2,"music, song, singing, songs, band, baby, album, sing, sound, play",0.38907558209715626
+nmf_k8_seed0,3,"iran, syria, egypt, israel, syrian, nuclear, regime, government, arab, gaza",0.3955568239587369
+nmf_k8_seed0,4,"school, students, teachers, kids, says, schools, parents, children, education, law",0.2510116702717164
+nmf_k8_seed0,5,"people, book, lot, things, time, did, actually, way, say, good",0.1608871638659887
+nmf_k8_seed0,6,"pakistan, afghanistan, taliban, afghan, military, pakistani, war, qaida, troops, al",0.43656066831214024
+nmf_k8_seed0,7,"economy, says, china, percent, growth, jobs, market, government, money, tax",0.179239531670459

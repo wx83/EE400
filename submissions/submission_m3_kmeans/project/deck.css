@@ -1,0 +1,88 @@
+:root {
+  --bg: #FFFFFF; --bg2: #EEF1F4; --bg3: #DCE2E8;
+  --ink: #343A3A; --ink2: #595959; --rule: #C1C1C1; --arrow: #6F7777;
+  --blue-f: #E8EFF4; --blue-s: #657C99; --blue-h: #6B7F9E;
+  --green-f: #F3F5F1; --green-s: #7B8F73;
+  --orange-f: #F9E9DC; --orange-s: #B6815F; --orange-h: #B47B57;
+  --pink-f: #F4E9E8; --pink-s: #A87978;
+  --yellow-f: #FBF6E8; --yellow-s: #B69A58;
+  --purple-f: #F3EFF7; --purple-s: #9B85B6;
+  --gray-f: #EEF1F4; --gray-s: #7A858F;
+  --off-f: #F2F2F2; --off-s: #B9B9B9;
+}
+
+section {
+  counter-increment: page;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Public Sans', Arial, sans-serif;
+  font-size: 28px;
+  line-height: 1.35;
+  padding: 128px 128px 160px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+section.alt { background: var(--bg2); }
+
+/* type scale: 72 / 56 / 36 / 28 / 24 */
+h1 { font-family: 'EB Garamond', Georgia, serif; font-size: 72px; font-weight: 600; line-height: 1.08; color: var(--ink); }
+h2 { font-family: 'EB Garamond', Georgia, serif; font-size: 56px; font-weight: 600; line-height: 1.1; color: var(--ink); }
+h3 { font-family: 'Public Sans', Arial, sans-serif; font-size: 28px; font-weight: 600; line-height: 1.25; color: var(--ink); }
+.label { font-size: 24px; font-weight: 600; letter-spacing: 1px; color: var(--blue-s); }
+.body { font-size: 28px; line-height: 1.35; color: var(--ink); }
+.small { font-size: 24px; line-height: 1.35; color: var(--ink2); }
+.ink { color: var(--ink); }
+
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; align-items: center; }
+.src { font-size: 24px; color: var(--ink2); }
+.pg { font-size: 24px; color: var(--ink2); }
+.pg::after { content: counter(page); }
+
+.row { display: flex; gap: 32px; }
+.col { display: flex; flex-direction: column; gap: 16px; }
+.grow { flex: 1; }
+
+.card { background: var(--blue-f); border: 2px solid var(--blue-s); border-radius: 12px; padding: 16px 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; }
+.card.green { background: var(--green-f); border-color: var(--green-s); }
+.card.orange { background: var(--orange-f); border-color: var(--orange-s); }
+.card.yellow { background: var(--yellow-f); border-color: var(--yellow-s); }
+.card.pink { background: var(--pink-f); border-color: var(--pink-s); }
+.card.purple { background: var(--purple-f); border-color: var(--purple-s); }
+.card.gray { background: var(--gray-f); border-color: var(--gray-s); }
+.card.off { background: var(--off-f); border: 2px dashed var(--off-s); }
+.card.plain { background: var(--bg); border-color: var(--rule); }
+
+.chip { font-size: 24px; padding: 8px 18px; border-radius: 24px; border: 2px solid var(--blue-s); background: var(--blue-f); color: var(--ink); }
+.chip.green { border-color: var(--green-s); background: var(--green-f); }
+.chip.orange { border-color: var(--orange-s); background: var(--orange-f); }
+.chip.pink { border-color: var(--pink-s); background: var(--pink-f); }
+.chip.yellow { border-color: var(--yellow-s); background: var(--yellow-f); }
+.chip.purple { border-color: var(--purple-s); background: var(--purple-f); }
+.chip.off { border: 2px dashed var(--off-s); background: var(--off-f); color: var(--ink2); }
+
+table { font-size: 24px; color: var(--ink); width: 100%; }
+.tight td { padding: 6px 12px; }
+.tight th { padding: 6px 12px; }
+tr.hd { background: var(--bg2); }
+tr.hd.blue { background: var(--blue-f); }
+tr.hd.orange { background: var(--orange-f); }
+tr.pick { background: var(--yellow-f); }
+
+.qa { display: flex; flex-direction: column; gap: 2px; }
+.q { font-size: 24px; font-weight: 600; color: var(--ink2); }
+.a { font-size: 28px; color: var(--ink); line-height: 1.3; }
+
+.concl { margin-top: auto; font-size: 28px; color: var(--ink); border-top: 2px solid var(--rule); padding-top: 14px; }
+
+/* big number tiles */
+.num { font-family: 'EB Garamond', Georgia, serif; font-size: 72px; font-weight: 600; line-height: 1; color: var(--ink); }
+.card .num { color: var(--ink); }
+
+/* explicit milestone questions */
+.qx { display: flex; flex-direction: column; gap: 4px; border-left: 6px solid var(--blue-s); padding: 2px 0 2px 18px; }
+.qx.orange { border-left-color: var(--orange-s); }
+.qx .q { font-size: 24px; font-weight: 600; color: var(--blue-s); }
+.qx.orange .q { color: var(--orange-s); }
+.qx .a { font-size: 26px; color: var(--ink); line-height: 1.3; }

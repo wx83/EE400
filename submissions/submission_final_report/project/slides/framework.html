@@ -1,0 +1,44 @@
+<section id="framework" style="gap:26px">
+<h2>Framework: the results mapped back to the three questions</h2>
+<p class="road">PREPARE → EXPLORE → CLASSIFY → <b>SYNTHESIZE</b></p>
+<div class="grid3" style="gap:36px">
+<div class="col" style="gap:10px;align-items:center">
+<div class="card" style="width:100%"><h3>Q1 · Subject or show format?</h3></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="small ink"><b>Models:</b> K-means, LDA, NMF make format clusters; BERTopic sends format to outliers</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="num" style="font-size:48px">6 in 10</p><p class="small ink">loops carry a real subject; 13–17% format, 23–28% generic talk</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card green" style="width:100%"><p class="small ink"><span class="hl">Strip format first</span>, then compare subjects.</p></div>
+</div>
+<div class="col" style="gap:10px;align-items:center">
+<div class="card purple" style="width:100%"><h3>Q2 · Do the topics generalize?</h3></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="small ink"><b>Models:</b> topic → codebook mapping vs zero-shot, on 50 held-out transcripts</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="num" style="font-size:48px">0.60 vs 0.38</p><p class="small ink">macro-F1, zero-shot vs mapped topics, 50 held-out transcripts</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card green" style="width:100%"><p class="small ink">Yes, <span class="hl">via the codebook</span>: topics show which categories exist, zero-shot assigns them.</p></div>
+</div>
+<div class="col" style="gap:10px;align-items:center">
+<div class="card orange" style="width:100%"><h3>Q3 · How do the programs differ?</h3></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="small ink"><b>Models:</b> topic share within each program from LDA, NMF, BERTopic</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card plain" style="width:100%"><p class="num" style="font-size:48px">3 of 3</p><p class="small ink">models agree: ME foreign news · ATC music, books · TOTN call-ins, science</p></div>
+<x-shape kind="arrow-down" style="width:14px;height:22px;background:#6F7777"></x-shape>
+<div class="card green" style="width:100%"><p class="small ink">They differ <span class="hl">by format as much as by subject</span>; compare within each program.</p></div>
+</div>
+</div>
+<ul class="take"><li>Q1: only about <span class="hl">6 in 10 loops carry a real subject</span>, so format is stripped before any comparison.</li><li>Q2: discovered topics show which categories exist; <span class="hl">zero-shot with the codebook assigns them</span> (macro-F1 0.60 vs 0.38).</li><li>Q3: the programs differ <span class="hl">by format as much as by subject</span>, and the comparison is made within each program.</li></ul>
+<div class="foot"><p class="src">Framework: subject vs format → 8-category news codebook → three programs · green boxes are the answers</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+This diagram puts the results back onto the framework from the title slide. Column one, subject or format: K-means, LDA and NMF each produced format clusters, and BERTopic pushed format into its outliers. Between 13 and 17 percent of loops are format and another quarter are generic talk, so only about six in ten loops carry a real subject. Column two, do the topics generalize: mapping discovered topics onto the eight news categories reached a macro-F1 near 0.38 with some categories never covered, while zero-shot classification with the same codebook reached 0.52 to 0.60. So yes, but through the codebook: the topic models show which categories exist, and zero-shot assigns them. Column three, how the programs differ: with format set aside, Morning Edition leans toward foreign news and the economy, All Things Considered toward music, books and stories, and Talk of the Nation toward call-ins, science and open conversation. Because Talk of the Nation supplies 77 percent of the loops, every comparison is made within a program, never by raw counts.
+
+含义（中文）：
+- 这页是 guideline 第 7 项 framework diagram：每一列一个研究问题，从问题 → 用了哪些模型 → 发现 → 回答，绿色框是答案。
+- Q1 的数字：format 占 13%（K-means）到 17%（NMF），generic 23%（K-means）到 28%（NMF）；约 30 个可命名主题（K-means 的 30 个 coherent cluster）。
+- Q2：映射 macro-F1 LDA 0.39、NMF 0.37；zero-shot NLI 0.52、embedding 0.60。n = 50，labels 是 LLM 生成的。
+- Q3 的比较都是"节目内部占比"，不是原始计数，因为 TOTN 占训练 loops 77%。
+- 这页和 title 页的 FRAMEWORK 一句话首尾呼应。</aside>
+</section>

@@ -1,0 +1,40 @@
+<section id="problem" style="gap:32px">
+<h2>Problem definition: four questions, one workflow</h2>
+<div class="row" style="gap:48px;align-items:flex-start">
+<div class="col" style="width:960px;gap:18px">
+<div class="qa"><p class="q">Q1 · Which topics are real?</p><p class="a">Which substantive subjects appear in the interviews, and which apparent topics are only introductions, call-ins or recurring segments?</p></div>
+<div class="qa"><p class="q">Q2 · Do the topics generalize?</p><p class="a">Can discovered topics be mapped to a news-category codebook and assigned to transcripts the system has never seen?</p></div>
+<div class="qa"><p class="q">Q3 · How do the programs differ?</p><p class="a">What do Morning Edition, All Things Considered and Talk of the Nation each cover, once format is set aside?</p></div>
+<div class="qa"><p class="q">Q4 · What does each method contribute?</p><p class="a">K-means, LDA, NMF, BERTopic and zero-shot classification: what each finds, and what each misses.</p></div>
+</div>
+<div class="col grow" style="gap:20px">
+<div class="card"><h3>Evidence of success</h3><p class="small ink">Topic keywords tied to real transcript text; category predictions compared with reference labels on held-out transcripts; every program claim backed by example loops.</p></div>
+<div class="card plain"><h3>Leakage control</h3><p class="small ink">Split by transcript. Vocabulary, models and K come from training only; thresholds are set on validation; the test set is used once, after the model is frozen.</p></div>
+</div>
+</div>
+<div class="col" style="gap:14px">
+<p class="label">WORKFLOW</p>
+<div class="row" style="gap:12px;align-items:center;flex-wrap:wrap">
+<p class="chip">Collect &amp; clean</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip green">Segment into loops</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip yellow">Vectorize: counts · TF-IDF · LSA · SBERT</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip orange">Discover topics</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip purple">Categorize</p>
+<x-shape kind="arrow-right" style="width:26px;height:14px;background:#6F7777"></x-shape>
+<p class="chip pink">Evaluate &amp; read</p>
+</div>
+</div>
+<div class="foot"><p class="src">Twelve-stage workflow from Milestone 2; stages 04 (segmentation) and 07–08 (models and K) were revised after K-means</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+The project is organised around four questions. Which topics are real subjects, and which are only show format? Can the topics be mapped to a news codebook and applied to unseen transcripts? How do the three programs differ once format is set aside? And what does each method contribute? Success means three things: keywords that point to real transcript text, category predictions checked against reference labels on held-out transcripts, and program claims backed by example loops. The workflow runs from cleaning and segmentation, through vectorization, topic discovery and categorization, to evaluation. One rule held throughout: the split is by transcript, everything is fitted on training data, thresholds come from validation, and the test set is touched once.
+
+含义（中文）：
+- Q1–Q4 是整个项目的主线，后面每一页的方法都对应回答其中一两个问题。
+- Evidence of success：关键词必须能追溯到真实文本；分类预测要在 held-out transcripts 上和 reference labels 比较；节目比较必须有例子支撑。
+- Leakage control：按 transcript 划分，loops 不会跨 split；词表、模型、K 只用 train；阈值只在 validation 上选；test 只用一次（locked_v1，2026-11-15）。
+- Workflow 六步对应 Milestone 2 的 12 个 stage；K-means 之后改了 segmentation（按 loop）和选 K 的方法。</aside>
+</section>

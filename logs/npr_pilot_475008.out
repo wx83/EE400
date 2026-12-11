@@ -1,0 +1,14 @@
+== prepare Sat Nov 14 22:46:11 PST 2026
+split                  pilot
+program                     
+All Things Considered     33
+Morning Edition           34
+Talk of the Nation        33
+Saved outputs/pilot ; inspect cleaning_audit.csv before proceeding.
+== quick fit Sat Nov 14 22:47:33 PST 2026
+Fitted on 100 documents. Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+== stability fit Sat Nov 14 22:47:36 PST 2026
+Fitted on 100 documents. Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+== report Sat Nov 14 22:47:44 PST 2026
+Saved outputs/pilot_report/answers.md
+== done Sat Nov 14 22:47:45 PST 2026

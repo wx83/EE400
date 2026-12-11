@@ -1,0 +1,60 @@
+predict == labels_: 1.0
+mean silhouette (all 12,176 loops): 0.19575023437883993
+    cluster                 name reading  size  sil_mean  sil_median  share_negative  share_TOTN                                                                                         top_terms
+16       16         Iran nuclear       C   127  0.422376    0.426653        0.000000    0.763780                      iran, nuclear, israel, war, oil, states, sanctions, iranian, weapons, united
+37       37       Science Friday       F   109  0.387219    0.368056        0.000000    0.889908                            video, week, flora, website, pick, com, sciencefriday, great, ira, hmm
+34       34      Romney campaign       C   240  0.387137    0.391629        0.000000    0.658333         romney, mitt, obama, campaign, gingrich, president, republican, newt, governor, candidate
+32       32       Women & family       M   139  0.370555    0.347264        0.000000    0.690647                                women, men, way, woman, family, children, year, cancer, did, black
+48       48                Music       C   250  0.369825    0.360061        0.000000    0.540000                                    music, song, singing, play, lot, great, hear, way, songs, love
+0         0         Space / NASA       C   172  0.362412    0.360026        0.000000    0.924419                         space, way, station, nasa, earth, moon, different, science, program, look
+14       14            Tea Party       C   228  0.357227    0.342490        0.004386    0.750000   party, tea, republican, republicans, conservative, movement, people, say, candidate, democratic
+19       19                 Film       C   190  0.353684    0.344155        0.000000    0.736842                                  film, movie, story, way, love, best, good, character, say, thing
+25       25     Political Junkie       F   182  0.347821    0.379505        0.010989    0.994505                       political, junkie, ken, rudin, week, wednesday, news, shirt, question, stay
+47       47  Israel & Arab world       C   116  0.317457    0.316712        0.000000    0.577586                                  israel, egypt, said, iran, syria, arab, gaza, way, day, military
+41       41  Pakistan & al-Qaida       C   171  0.309972    0.314039        0.000000    0.485380        pakistan, afghanistan, al, government, taliban, qaida, military, united, pakistani, states
+29       29       Water & rivers       C   227  0.307188    0.297038        0.008811    0.797357                                  water, river, lot, oil, need, way, actually, city, things, thing
+12       12              Schools       C   287  0.303541    0.293842        0.000000    0.860627             school, students, teachers, high, kids, schools, parents, college, teacher, education
+36       36          Health care       C   154  0.298809    0.269241        0.000000    0.714286                          health, care, law, insurance, people, plan, big, julie, say, republicans
+46       46               Sports       C   227  0.293630    0.296495        0.008811    0.674009                                 game, play, team, games, big, say, season, football, players, day
+18       18      Wars & veterans       C   183  0.290595    0.277048        0.000000    0.765027                  war, world, iraq, afghanistan, people, military, civil, country, congress, years
+24       24                Books       C   336  0.271412    0.260511        0.011905    0.797619                               book, read, books, reading, story, write, writing, author, way, new
+30       30               Energy       C   179  0.264570    0.254278        0.033520    0.893855                           energy, power, solar, wind, need, things, grid, car, different, nuclear
+23       23    Science & climate       C   230  0.228509    0.209241        0.013043    0.917391                        science, talk, say, scientists, climate, change, talking, come, lot, great
+20       20      Tax & debt deal       C   225  0.207184    0.183977        0.022222    0.480000     tax, house, republicans, democrats, president, congress, republican, senate, government, deal
+13       13     Medical research       C   315  0.199368    0.178727        0.031746    0.879365                           brain, study, studies, dr, use, research, sleep, patients, people, long
+21       21        Intro / outro       F   279  0.193071    0.185043        0.060932    0.949821                today, nice, conversation, website, email, washington, join, joins, click, program
+8         8      Money & economy       C   219  0.190605    0.163419        0.000000    0.662100                                      money, lot, make, people, pay, way, say, says, percent, does
+35       35        World affairs       M   213  0.183762    0.153077        0.070423    0.774648                 states, united, world, pakistan, country, countries, president, state, say, china
+27       27         Law & courts       C   344  0.182018    0.173526        0.052326    0.752907                           law, case, court, state, say, federal, says, criminal, police, actually
+39       39     Obama presidency       C   289  0.173153    0.147411        0.103806    0.615917                   president, obama, said, people, election, say, says, house, republicans, romney
+17       17     “New York, city”       M   303  0.172899    0.150435        0.042904    0.752475                                   new, york, city, times, people, bureau, news, time, said, today
+9         9            “hmm, mm”       F   127  0.168059    0.147296        0.086614    0.889764                                     hmm, mm, people, said, years, make, house, white, film, video
+22       22       Sign-off “bye”       F   231  0.167619    0.143150        0.069264    0.818182                                    good, luck, bye, doing, great, things, today, day, morning, hi
+31       31   “people, lot, say”       G   565  0.163363    0.149588        0.030088    0.840708                                  people, lot, say, way, things, different, time, look, work, make
+7         7         “little bit”       G   279  0.161039    0.132672        0.068100    0.835125                               little, bit, talk, things, different, come, thing, maybe, time, say
+28       28          “did, said”       G   354  0.159235    0.136432        0.064972    0.819209                                    did, lot, time, said, things, people, actually, say, went, way
+33       33        China economy       C   202  0.158018    0.132347        0.079208    0.618812           china, world, chinese, economy, countries, says, american, country, government, percent
+49       49   Call-in “hi, line”       F   412  0.156937    0.138271        0.084951    0.985437                               hi, ph, line, question, ahead, air, talking, email, caller, calling
+45       45         Senate races       C   369  0.144915    0.129271        0.119241    0.834688  senate, republican, state, republicans, democrats, governor, race, senator, election, democratic
+15       15        Cars & phones       C   230  0.140605    0.125385        0.082609    0.856522                                         car, lot, cars, way, big, say, make, actually, phone, new
+3         3        Kids & family       C   273  0.135713    0.113616        0.109890    0.827839                           kids, family, children, parents, school, things, thing, life, home, lot
+2         2                Syria       C   228  0.128727    0.110730        0.122807    0.640351                  government, syria, people, country, state, syrian, egypt, says, question, regime
+44       44        Reported news       M   244  0.123885    0.107309        0.077869    0.168033                           says, people, news, city, government, new, day, language, year, foreign
+10       10      “year, percent”       G   208  0.122082    0.095683        0.177885    0.745192                         year, percent, actually, people, lot, time, years, different, number, new
+6         6      Afghanistan war       C   193  0.121041    0.116969        0.150259    0.668394                   military, war, afghanistan, pakistan, iraq, troops, lot, taliban, say, american
+1         1          Jobs & work       C   275  0.117444    0.088519        0.134545    0.814545                                     work, job, jobs, people, working, years, make, day, way, time
+43       43      Race in America       C   149  0.112408    0.095002        0.161074    0.791946                         white, black, house, say, american, race, people, african, history, young
+40       40          “years ago”       G   234  0.110722    0.085416        0.166667    0.773504                                         years, ago, time, life, long, year, old, say, way, change
+38       38          “said, day”       G   234  0.105347    0.079696        0.153846    0.807692                                       said, day, people, did, tell, good, went, time, man, little
+4         4     “things, people”       G   295  0.086301    0.055024        0.189831    0.877966                                   things, people, time, make, way, good, need, thing, great, look
+5         5        “lot, people”       G   259  0.083214    0.069117        0.162162    0.833977                                     lot, people, water, things, big, did, money, year, time, good
+26       26        Thanks “Neal”       F   249  0.078506    0.060749        0.289157    0.895582                         time, today, news, appreciate, washington, neal, joined, stay, talk, long
+11       11         Life stories       C   291  0.045078    0.032962        0.312715    0.735395                                  story, life, family, book, years, said, great, tell, people, day
+42       42           “actually”       G   341  0.008440   -0.008869        0.530792    0.847507                            actually, different, make, say, way, time, thing, sure, people, little 
+   reading  clusters  loops  sil_mean  loop_share
+0       C        30   6919  0.239821    0.568249
+1       F         7   1589  0.214176    0.130503
+2       G         9   2769  0.111083    0.227415
+3       M         4    899  0.212775    0.073834
+saved outputs/kmeans_silhouette_profile
+== done Wed Dec  9 19:09:15 PST 2026

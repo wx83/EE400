@@ -1,0 +1,12 @@
+== prepare main Sat Nov 14 22:51:18 PST 2026
+split                  test  train  validation
+program                                       
+All Things Considered    17    450          33
+Morning Edition          16    450          34
+Talk of the Nation       17    450          33
+Saved outputs/main ; inspect cleaning_audit.csv before proceeding.
+== fit main Sat Nov 14 22:52:38 PST 2026
+Fitted on 1350 documents. Human work: topic_examples.csv, topic_category_map.template.json and blinded labels. No topic classification F1 exists yet.
+== report Sat Nov 14 22:53:44 PST 2026
+Saved outputs/main_report/answers.md
+== done Sat Nov 14 22:53:46 PST 2026

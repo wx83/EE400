@@ -1,0 +1,29 @@
+<section id="synthesis" style="gap:26px">
+<h2>Synthesis: which model gave which insight</h2>
+<p class="road">PREPARE → EXPLORE → CLASSIFY → <b>SYNTHESIZE</b></p>
+<div class="row" style="gap:36px;align-items:flex-start">
+<table class="tight" style="width:940px">
+<tr class="hd blue"><th style="width:20%">Model</th><th style="width:48%">Insight it added</th><th style="width:32%">Evidence</th></tr>
+<tr><td>K-means</td><td><span class="hl">43% of loops are format or filler</span>, and big subjects split into pieces</td><td>Silhouette + reading 50 clusters</td></tr>
+<tr><td>LDA</td><td>Programs differ <span class="hl">by format as much as subject</span></td><td>Call-in topic: 9% TOTN vs 2% ME</td></tr>
+<tr><td>NMF</td><td>Format has <span class="hl">three faces</span>: call-ins, sign-offs, a segment</td><td>Three format topics, 17% of loops</td></tr>
+<tr><td>BERTopic</td><td>Foreign coverage is <span class="hl">crisis by crisis</span></td><td>44 topics, coherence 0.31</td></tr>
+<tr><td>Zero-shot</td><td><span class="hl">A fixed codebook beats mapped topics</span> on unseen text</td><td>Macro-F1 0.52–0.60 vs 0.37–0.39</td></tr>
+</table>
+<div class="col grow" style="gap:16px">
+<div class="card green"><h3>Where they agreed</h3><p class="small ink">Same program pattern in LDA, NMF and BERTopic: <span class="hl">a property of the data</span>. Named subjects always most coherent; generic talk least.</p></div>
+<div class="card orange"><h3>Where they disagreed</h3><p class="small ink">LDA covers science and health, NMF culture and society: <span class="hl">each misses part of the codebook</span>. Silhouette ranks Science Friday 2nd; coherence calls it format. NLI over-labels, embedding under-labels.</p></div>
+</div>
+</div>
+<ul class="take"><li><span class="hl">NPR interviews cover about 30 nameable subjects wrapped in a lot of show format.</span></li><li>Which subjects dominate <span class="hl">depends on the program as much as on the news</span>.</li><li>Where the models agreed we trust the result; where they disagreed we learned what each metric really measures.</li></ul>
+<div class="foot"><p class="src">Test F1 against LLM-generated reference labels (Claude), n = 50; topic readings drafted by Claude and confirmed by the student</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Each model added something the others did not. K-means showed how much of the data is format and filler, 43 percent, and that hard clusters shatter big subjects. LDA showed that programs differ by format as much as by subject: the call-in topic belongs to Talk of the Nation, reported foreign news to Morning Edition. NMF showed that format has three faces, call-ins, introductions and sign-offs, and a weekly segment, each with its own vocabulary. BERTopic showed that foreign coverage is crisis by crisis. And zero-shot classification showed that a fixed codebook labels unseen transcripts better than topics mapped by hand. Where they agreed, on the program pattern, I trust the result, because three different methods found it. Where they disagreed is just as useful: LDA and NMF each covered only part of the codebook, which explains the mapping’s low macro-F1; silhouette and coherence disagreed about Science Friday, which tells me silhouette measures word uniqueness; and the two zero-shot methods err in opposite directions, which suggests combining them.
+
+含义（中文）：
+- 这页满足 synthesis 的四点：回答问题；哪个模型给了哪个 insight 以及怎么得到的；模型一致之处和它说明什么；不一致之处和它说明什么。
+- 一致 → 是数据的性质而不是模型的偶然：三个模型的 ME / ATC / TOTN 差异相同。
+- 不一致三条：(1) LDA K=8 有 science、health 但没有 culture、society，NMF K=8 相反 → 映射到 codebook 时有类别 F1 = 0，macro-F1 被拉低；(2) silhouette 把 Science Friday 排第二，NPMI + 阅读判断它是 format → silhouette 只看词汇独特性；(3) NLI 多标签过度预测（HEALTH 19 次 vs 真实 7），embedding 只给一个标签 → 可以组合。
+- 最后一句是对研究问题的回答：约 30 个可命名主题 + 大量节目形式；主题分布取决于节目类型。
+- 页脚：F1 是对 LLM reference labels 的一致度，n = 50。</aside>
+</section>

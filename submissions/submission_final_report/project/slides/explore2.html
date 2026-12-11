@@ -1,0 +1,27 @@
+<section id="explore2" style="gap:26px">
+<h2>Exploration II · LDA, NMF and BERTopic side by side</h2>
+<p class="road">PREPARE → <b>EXPLORE</b> → CLASSIFY → SYNTHESIZE</p>
+<div class="grid3">
+<div class="card"><h3>LDA · 8 topics · word counts</h3><div class="row" style="gap:12px;align-items:center"><div class="bar" style="width:200px"></div><p class="small ink">coherence 0.14</p></div><p class="small ink">Finds politics, wars, foreign news and science. Puts format into one call-in topic. <span class="hl">Leaves 45% of loops in generic topics.</span></p></div>
+<div class="card green"><h3>NMF · 12 topics · TF-IDF</h3><div class="row" style="gap:12px;align-items:center"><div class="bar" style="width:371px"></div><p class="small ink">coherence 0.26</p></div><p class="small ink">Finds the campaign, Congress, schools, war, books and the economy. <span class="hl">Separates three kinds of format, 17% of loops.</span> Still leaves 28% generic.</p></div>
+<div class="card purple"><h3>BERTopic · 44 topics · embeddings</h3><div class="row" style="gap:12px;align-items:center"><div class="bar" style="width:443px"></div><p class="small ink">coherence 0.31</p></div><p class="small ink">Gives each crisis its own topic: Syria, Libya, Egypt, Iran. Forms no format topic. <span class="hl">Leaves 38% of loops as outliers.</span></p></div>
+</div>
+<p class="label">THE SAME LOOP, THREE MODELS</p>
+<div class="row" style="gap:20px;align-items:stretch">
+<div class="card plain grow"><p class="small ink">“As Gingrich Fades, Eyes Turn To VP Picks”<br><b>LDA</b> politics · <b>NMF</b> campaign · <b>BERTopic</b> campaign</p></div>
+<div class="card plain grow"><p class="small ink">“Newly Discovered Star Shouldn’t Exist”<br><b>LDA</b> science · <b>NMF</b> generic talk · <b>BERTopic</b> space</p></div>
+<div class="card plain grow"><p class="small ink">“Obama To Reveal Deficit-Cutting Plan”<br><b>LDA</b> politics · <b>NMF</b> economy · <b>BERTopic</b> campaign</p></div>
+</div>
+<ul class="take"><li><span class="hl">Coherence rises as the representation moves from counts to meaning</span>: LDA 0.14, NMF 0.26, BERTopic 0.31.</li><li>Why coherence first: <span class="hl">a topic is only a list of words, and it is useful only if a person can read it as one subject</span>; there is no ground truth for topics, so accuracy cannot be scored.</li><li>Why NPMI: <span class="hl">it agrees best with human judgments of topic quality</span> (Lau et al. 2014), it needs only the top words and the corpus, so LDA, NMF and BERTopic sit on one scale, and it is bounded from −1 to 1.</li><li><span class="hl">All three models agree on the program pattern</span>: ME foreign news and economy, ATC music and books, TOTN call-ins and science.</li></ul>
+<div class="foot"><p class="src">NPMI(w₁,w₂) = log[P(w₁,w₂) / P(w₁)P(w₂)] ÷ −log P(w₁,w₂), averaged over the 45 pairs of a topic’s top-10 words on 12,176 training loops · K chosen by coherence, seed stability and reading</p><p class="pg"></p></div>
+<aside>SAY (about 75 seconds):
+Three topic models, one picture. The bar in each card is coherence, and I want to say why that is the number I rank them by. A topic model does not give me an answer; it gives me a list of words. That list is useful only if a person can read it as one subject, and there is no ground truth for topics, so I cannot score accuracy. Coherence is the automatic check that comes closest to “can a human read this”. I measure it with NPMI: how much more often a topic’s top words appear in the same loop than chance would predict, normalised to run from minus one to one. I chose NPMI for three reasons: it is the automatic score that agrees best with human judgments of topic quality; it needs only the top words and the corpus, so LDA, NMF and BERTopic are measured on exactly the same scale; and the normalisation stops rare words from inflating it. On that scale LDA, on word counts, is lowest at 0.14, NMF at 0.26, and BERTopic, on sentence embeddings, highest at 0.31, at the price of 38 percent outliers. The bottom row follows three real loops: on a campaign story all three agree; on an astronomy story NMF blurs it into generic talk; on a deficit story the models disagree whether it is politics or money. All three agree on the program pattern, which is the finding I trust most.
+
+含义（中文）：
+- 这页回应 guideline 的建议："一张图看多个模型"。横条长度 = NPMI（0.14 / 0.26 / 0.31），按同一比例画。
+- 为什么 coherence 最重要：(1) topic model 的输出只是一串词，只有读起来像"同一件事"才能命名、才能回答"节目在讲什么"；(2) topic 没有 ground truth，不能算 accuracy，coherence 是主要的无监督质量检查；(3) 模型自带目标不能替代：Chang et al. 2009（"Reading Tea Leaves"）发现 held-out perplexity 更好的 LDA，人反而觉得更难懂；NMF 的 reconstruction error 同理，只说明拟合好。我们的 K 选择里 perplexity 偏小 K、reconstruction error 没有 elbow，最后靠 NPMI + 阅读。
+- NPMI 定义：NPMI(wᵢ,wⱼ) = log[P(wᵢ,wⱼ)/(P(wᵢ)P(wⱼ))] ÷ (−log P(wᵢ,wⱼ))，P 是 12,176 个训练 loops 里出现该词（或同时出现两词）的 loop 比例；范围 −1 到 1（1 = 总是同现，0 = 和随机一样）；一个 topic 的 NPMI = top-10 词 45 对的平均。
+- 为什么选 NPMI：(1) Lau et al. 2014 比较多种自动指标，NPMI 和人对 topic 可解释性的打分相关性最高；(2) 模型无关，只要 top words 和语料，LDA（概率）、NMF（矩阵分解）、BERTopic（embedding 聚类）能放在同一把尺子上；(3) 归一化，普通 PMI 无上下界且偏向罕见词，NPMI 固定在 −1 到 1，可跨 topic、跨模型比较；(4) 局限：只看共现，不看是否有意义，重复内容也能抬高分数（如 BERTopic 里 Freud/cocaine 重播 topic），所以同时读 topic 词和例句。
+- LDA K=8：NPMI 0.143，两个 generic topic 占 45%。NMF K=12：0.260，三个 format topic 合计 16.9%，generic 27.8%。BERTopic mcs=50：44 topics，0.31，outliers 38%。
+- 三个例子来自 ksweep topic_example_titles.csv 和 BERTopic topics_mcs50.csv 的 top loops；用标题不用原文，因为 NPR 文本有版权。第二个例子说明 NMF 的 "generic / science talk" 把真正的科学内容和泛泛对话混在一起；第三个例子说明"政治"和"经济"的边界在不同模型里不同。</aside>
+</section>

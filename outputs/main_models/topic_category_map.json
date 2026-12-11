@@ -1,0 +1,4 @@
+{
+  "lda_k8_seed0": {"0": ["WORLD"], "1": [], "2": ["SCI_TECH"], "3": ["WORLD"], "4": ["BUSINESS"], "5": [], "6": ["POLITICS"], "7": ["HEALTH", "ENVIRONMENT"]},
+  "nmf_k8_seed0": {"0": ["POLITICS"], "1": ["POLITICS"], "2": ["CULTURE"], "3": ["WORLD"], "4": ["SOCIETY"], "5": [], "6": ["WORLD"], "7": ["BUSINESS"]}
+}

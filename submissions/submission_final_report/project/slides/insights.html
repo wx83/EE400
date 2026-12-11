@@ -1,0 +1,24 @@
+<section id="insights" style="gap:28px">
+<h2>Insights: what the whole workflow taught us</h2>
+<div class="grid3">
+<div class="card off"><h3>1 · Format is the main confound</h3><p class="small ink">Every word-count model built format topics: 7 K-means clusters (13% of loops), LDA’s call-in topic, three NMF topics (17%). Only BERTopic absorbed them.</p></div>
+<div class="card"><h3>2 · Names make topics; chatter does not</h3><p class="small ink">Iran, Romney and Political Junkie top both silhouette and NPMI. “Things, people, actually” sit at the bottom of every model.</p></div>
+<div class="card green"><h3>3 · Programs differ by format and subject</h3><p class="small ink">ME: reported foreign news and economy. ATC: music, books, stories. TOTN: call-ins, science, open conversation. LDA, NMF and BERTopic agree.</p></div>
+<div class="card purple"><h3>4 · Meaning beats counts for coherence</h3><p class="small ink">NPMI rose from 0.14 (LDA) to 0.26 (NMF) to 0.31 (BERTopic), but BERTopic set aside 38% of loops as outliers.</p></div>
+<div class="card yellow"><h3>5 · Given labels beat discovered ones</h3><p class="small ink">Zero-shot macro-F1 0.52–0.60 vs 0.37–0.39 for topic mapping: a fixed codebook has no coverage gaps.</p></div>
+<div class="card pink"><h3>6 · No metric replaced reading</h3><p class="small ink">Perplexity, reconstruction error and silhouette each pointed to a different K. Coherence plus reading the top loops decided K every time.</p></div>
+</div>
+<p class="concl">Explore with topic models to learn what is in the data and what to clean; label with a codebook and zero-shot once the categories are known.</p>
+<div class="foot"><p class="src">Topic readings were drafted by Claude from top terms and nearest loops and confirmed by the student; they are not an independent human rating</p><p class="pg"></p></div>
+<aside>SAY (about 60 seconds):
+Six things I take away. First, show format is the main confound in interview data: every bag-of-words model made topics out of call-ins, sign-offs and named segments, and only the embedding model absorbed them. Second, named entities make coherent topics and generic conversation never does, whatever the metric. Third, the three programs differ by format as much as by subject: Morning Edition reports foreign news and the economy, All Things Considered features music, books and stories, and Talk of the Nation is call-ins, science and open conversation. Fourth, coherence rose as the representation moved from counts to meaning, but BERTopic paid with 38 percent outliers. Fifth, for labelling, a fixed codebook with zero-shot classification beat mapping discovered topics, because mapping leaves categories uncovered. Sixth, no single metric chose K; reading the topics did. So the workflow I would reuse is: explore with topic models, then label with zero-shot.
+
+含义（中文）：
+- 1：format 是最大干扰项。K-means 7 个 format cluster（13%），LDA T5 call-in topic，NMF K=12 三个 format topic 合计 17%。BERTopic 没有单独的 format topic，但把它们当 outlier 或并入内容 topic。
+- 2：专有名词（Iran、Romney、Rudin）让 silhouette 和 NPMI 同时高；口语词在所有模型里都最低。
+- 3：三个模型对节目差异的结论一致，说明这是数据的性质，不是某个模型的偶然。
+- 4：NPMI 0.14 → 0.26 → 0.31，但 BERTopic 的 38% outlier 是代价。
+- 5：zero-shot 的 macro-F1 优势来自没有 coverage gap。
+- 6：perplexity 偏小 K，reconstruction error 没有 elbow，silhouette 偏大 k；最后都靠 coherence + 读 top loops 决定。
+- 页脚声明：topic 的阅读判断由 Claude 起草、学生确认，不是独立人工评分。</aside>
+</section>
